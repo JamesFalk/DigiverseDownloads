@@ -1,0 +1,84 @@
+MARKET CONDITIONS: (Friday | November 13, 2026 | 10:27 PM)
+Index: Up Nt Dn Odds Årn RSI Gravity
+SPY : 18% 59% 18% ntrl 23 .47 (Hôver)
+QQQ : 35% 29% 29% up-ntrl 29 .41 (Hôver)
+DIA : 12% 59% 24% ntrl 22 .52 (Hôver)
+BTC* : 17% 33% 46% ntrl-dn -85 .24 (Crãsh)
+ETH* : 17% 25% 54% dn -85 .24 (Crãsh)
+SVIX : 47% 12% 35% up-ntrl -8 .42 (Hôver)
+Indices Forecast Table:
+[Asset (Prsnt | Opts | tm mWP~mF | cWP~cF) | ENV | Arn | RSI]
+SVIX (23.2b | ——— |4d 1.1x~24.8b|1.1x~25.6b) |1:2ƒivs| -8 |.42
+C_OIL (88.9b | ——— |3d 1.1x~97.7b|1.2x~103b) |1:2ƒivs| -37 |.41
+DIA (523b | ——— |1d 1.0x~527b|1.0x~529b) |3:3ƒivs| 22 |.52
+GLD (355b | ——— |1d 1.0x~358b|1.0x~363b) |4:1ƒivs| -46 |.37
+BTC* (67.8Kb | ——— |7d 1.2x~80.2Kb|1.2x~79.6Kb) |1:-3ƒivs| -85 |.24
+COIN (128b | ——— |5d 1.1x~138b|1.1x~139b) |1:1ƒivs| -79 |.30
+HOOD (77.9b | ——— |2d 1.1x~82.4b|1.1x~89.1b) |1:1ƒivs| 26 |.33
+REM (16.2b | ——— |3d 1.1x~17.1b|1.1x~17.5b) |2:-2ƒivs| -73 |.28
+TPOR (35.3b | ——— |0d 1.0x~35.3b|0.9x~33.2b) |3:4ƒivs| -8 |.56
+ONLN (58.6b | ——— |0d 1.0x~58.6b|1.0x~57.0b) |4:4ƒivs| 2 |.54
+RETL (9.28b | ——— |0d 1.0x~9.28b|0.9x~8.76b) |5:3ƒivs| 9 |.56
+PBJ (48.2b | ——— |0d 1.0x~48.2b|1.0x~47.7b) |4:4ƒivs| 7 |.54
+HEAL (30.1b | ——— |0d 1.0x~30.1b|0.9x~27.8b) |3:-1ƒivs| -76 |.49
+XLE (65.0b | ——— |1d 1.0x~65.8b|1.1x~69.4b) |1:3ƒivs| 16 |.49
+FMAT (58.4b | ——— |2d 1.0x~58.5b|1.0x~58.2b) |4:3ƒivs| -9 |.53
+MADE (33.3b | ——— |1d 1.0x~33.6b|1.0x~34.2b) |2:3ƒivs| 22 |.48
+ARTY (65.6b | ——— |1d 1.0x~66.4b|1.1x~69.6b) |1:2ƒivs| 45 |.44
+QTUM (130b | ——— |2d 1.0x~132b|1.0x~136b) |1:2ƒivs| 57 |.43
+BOTZ (31.2b | ——— |1d 1.0x~31.7b|1.1x~33.2b) |1:1ƒivs| 26 |.37
+NLR (88.4b | ——— |10d 1.0x~92.5b|1.0x~91.5b) |3:2ƒivs| 5 |.39
+DFEN (50.3b | ——— |0d 1.0x~50.3b|0.9x~47.3b) |3:4ƒivs| 46 |.54
+MSOS (3.72b | ——— |10d 1.0x~3.75b|1.0x~3.62b) |3:-1ƒivs| -79 |.38
+Big Movers Forecast Table:
+[Asset (Prsnt | Opts | tm mWP~mF | cWP~cF) | ENV | Arn | RSI]
+U (52.8b | ~46opts |0d 1.0x~52.8b|0.7x~37.8b) |6:5ƒivs| 26 |.67
+HIMS (19.7b | ~24opts |5d 1.5x~29.8b|1.5x~29.1b) |1:-1ƒivs| -43 |.28
+DKNG (18.9b | ~15opts |1d 1.0x~19.3b|1.1x~20.6b) |-1:2ƒivs| -2 |.43
+UPST (19.6b | ~10opts |5d 1.2x~22.6b|1.2x~22.6b) |2:-1ƒivs| -79 |.29
+CMG (35.3b | ~9opts |0d 1.0x~35.3b|0.8x~29.5b) |5:4ƒivs| 48 |.64
+SIRI (31.9b | ~9opts |0d 1.0x~31.9b|0.8x~25.5b) |4:4ƒivs| -59 |.70
+SOC (73.0cb | ~7opts |5d 3.9x~2.82b|3.7x~2.68b) |-1:1ƒivs| -85 |.09
+RUN (8.63b | ~7opts |0d 1.0x~8.63b|0.8x~7.04b) |5:3ƒivs| -43 |.53
+KGC (20.8b | ~6opts |18d 1.1x~21.9b|1.0x~20.1b) |3:2ƒivs| -33 |.39
+RGTI (9.62b | ~6opts |5d 1.1x~11.1b|1.2x~11.3b) |4:-1ƒivs| 14 |.38
+RKT (13.7b | ~6opts |0d 1.0x~13.7b|0.9x~12.1b) |5:3ƒivs| -16 |.58
+GAP (21.1b | ~6opts |4d 1.1x~22.3b|1.1x~22.5b) |2:-1ƒivs| -73 |.39
+PFE (28.9b | ~5opts |15d 1.0x~29.1b|0.9x~27.1b) |1:1ƒivs| -73 |.44
+CCL (29.2b | ~5opts |0d 1.0x~29.2b|0.9x~25.4b) |5:3ƒivs| -73 |.56
+GME (25.9b | ~5opts |0d 1.0x~25.9b|0.8x~19.8b) |4:5ƒivs| 78 |.61
+UNG (10.2b | ~5opts |0d 1.0x~10.2b|0.9x~8.63b) |5:4ƒivs| 54 |.54
+QBTS (9.56b | ~4opts |1d 1.0x~9.77b|1.1x~10.8b) |3:1ƒivs| 27 |.33
+JOBY (5.08b | ~4opts |0d 1.0x~5.08b|1.0x~4.85b) |6:3ƒivs| 24 |.50
+ET (19.4b | ~4opts |2d 1.0x~19.9b|1.1x~20.8b) |1:2ƒivs| 11 |.40
+ONDS (5.16b | ~4opts |5d 1.2x~6.09b|1.2x~6.32b) |2:1ƒivs| 9 |.39
+AAL (13.2b | ~4opts |0d 1.0x~13.2b|0.9x~12.2b) |6:3ƒivs| 24 |.52
+EPD (38.3b | ~4opts |0d 1.0x~38.3b|0.8x~32.0b) |2:5ƒivs| 69 |.60
+SBET (5.61b | ~4opts |5d 1.3x~7.02b|1.2x~6.96b) |1:1ƒivs| -83 |.27
+BB (8.90b | ~4opts |15d 1.0x~8.90b|0.9x~8.20b) |4:3ƒivs| 39 |.52
+KHC (25.1b | ~3opts |0d 1.0x~25.1b|0.9x~23.3b) |3:5ƒivs| -64 |.54
+RCAT (3.80b | ~3opts |3d 1.1x~4.25b|1.2x~4.66b) |2:1ƒivs| 32 |.34
+SERV (2.62b | ~3opts |1d 1.0x~2.66b|1.0x~2.71b) |5:2ƒivs| 27 |.43
+QUBT (5.56b | ~2opts |5d 1.1x~6.36b|1.2x~6.46b) |3:-2ƒivs| 14 |.36
+
+
+ChampWinJim's Daily Options Recos
+Friday | November 13, 2026 | 10:27 PM
+Active Filter: ≥ 70% Forecast Win Rates and/or Best Forecasts <$>
+
+( (+) ) =by Fri Nov 13  ( (+)+) =by Fri Nov 20  ( ( ) ) x =MissedTwoWeeksOut+ ?=no data
+
+
+
+(| [6-Single-Locked Puts] |)
+
+(| [QUBT, FPiv #5wk | 4 : 1 : 0 | 5.5P, $0.18, 69 | 78%m71) | 100.0% Forecast Win] <$> |)  ++
+(| [SERV, Abroon #5wk | 4 : 1 : 0 | 2.5P, $0.08, 56 | 70% m56) | 100.0% Forecast Win] |)  ++
+(| [ONDS, Auto #5wk | 1 : 1 : 0 | 5.0P, $0.15, 58 | 70%m61) | 100.0% Forecast Win] <$> |)  ++
+(| [ACHR, RSI _inv #4wk | 1 : 1 : 0 | 4.0P, $0.15, 73 | 80% m72) | 100.0% Forecast Win] |)  ++
+(| [SBET, RSI _inv #2wk | 6 : 1 : 0 | 5.5P, $0.20, 67 | 76% m68) | 100.0% Forecast Win] <$> |)  ++
+(| [NOK, Abroon #2wk | 2 : 1 : 0 | 8.0P, $0.22, 65 | 74%m71) | 100.0% Forecast Win] <$> |)  ++
+
+[( (+) ) 0 (0%) by Friday Nov 13 
+ [( (+)+)  6 (100%) by Friday Nov 20 
+  ( ( ) ) x  0 (0%) MissedTWO+]]
