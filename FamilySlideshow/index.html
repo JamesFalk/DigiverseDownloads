@@ -17,6 +17,18 @@
 <style>
     table { border-collapse: collapse; }
     td { border: 1px solid black; padding: 5px; }
+
+    #controlbar {
+        position: fixed; left: 0; bottom: 0; width: 100%;
+        display: flex; gap: 6px; padding: 6px; box-sizing: border-box;
+        background-color: black; z-index: 98;
+    }
+    #controlbar button {
+        flex: 1; height: 70px; font-size: x-large; font-weight: bold;
+        background-color: #333; color: lightgray;
+        border: 2px solid gray; border-radius: 6px;
+    }
+    #controlbar button.playing { background-color: lightblue; color: black; border-color: white; }
 </style>
 <br>
 <div class="container" style="width: 100%; margin: 0 auto; border: 2px solid black; text-align: center; font-size: xxx-large;">
@@ -24,44 +36,105 @@
     <img src="../_nav_icons_/SlideShow.jpg">
     <b>  Slideshow:</b>
     <br>
+</div>
+
+<div id="controlbar">
+    <button id="btn-reshuffle">RESHUFFLE</button>
+    <button class="musicbtn" data-track="MusicA.mp3">MUSIC A</button>
+    <button class="musicbtn" data-track="MusicB.mp3">MUSIC B</button>
+    <button class="musicbtn" data-track="MusicC.mp3">MUSIC C</button>
+    <button id="btn-musicoff">MUSIC OFF</button>
+</div>
 
 <script>
+    // ---------- Music ----------
+    const MUSIC_DIR = 'music/';   // folder next to this file (case-sensitive on GitHub Pages)
+    const audio = new Audio();
+    audio.loop = true;
+    let currentTrack = null;
+    const musicButtons = document.querySelectorAll('.musicbtn');
+
+    function updateMusicButtons() {
+        musicButtons.forEach(b => b.classList.toggle('playing', b.dataset.track === currentTrack && !audio.paused));
+    }
+
+    musicButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const track = btn.dataset.track;
+            if (track === currentTrack) {
+                // Same button: toggle pause/play
+                if (audio.paused) audio.play(); else audio.pause();
+            } else {
+                // Different button: switch tracks
+                currentTrack = track;
+                audio.src = MUSIC_DIR + track;
+                audio.play().catch(err => console.error('Could not play ' + track + ':', err));
+            }
+        });
+    });
+    document.getElementById('btn-musicoff').addEventListener('click', () => {
+        audio.pause();
+        audio.removeAttribute('src');
+        audio.load();          // fully stops and releases the track
+        currentTrack = null;
+        updateMusicButtons();
+    });
+
+    audio.addEventListener('play', updateMusicButtons);
+    audio.addEventListener('pause', updateMusicButtons);
+    audio.addEventListener('error', () => { console.error('Missing or unplayable: ' + audio.src); currentTrack = null; updateMusicButtons(); });
+
+    // ---------- Slideshow ----------
     fetch('images.json')
         .then(response => response.json())
         .then(imageArray => {
             const container = document.querySelector('.container');
+            const controlbar = document.getElementById('controlbar');
             const img = document.createElement('img');
-            const MARGIN = 10; // px gap around the image
+            const MARGIN = 10;      // px gap around the image
+            const INTERVAL = 3000;  // ms per image
 
-            // Fixed box from just below the header to the bottom of the screen.
-            // object-fit: contain scales the image to fill whichever dimension
-            // runs out first, without cropping or distorting it.
-            img.style.cssText = 'position: fixed; left: 0; width: 100vw; object-fit: contain; object-position: center;';
+            // Fixed box between the header and the button bar.
+            // object-fit: contain fills whichever dimension runs out first, no cropping.
+            img.style.cssText = 'position: fixed; object-fit: contain; object-position: center;';
 
             function layout() {
-                const headerBottom = container.getBoundingClientRect().bottom;
-                const top = Math.max(headerBottom, 0) + MARGIN;
+                const top = Math.max(container.getBoundingClientRect().bottom, 0) + MARGIN;
+                const bottom = controlbar.getBoundingClientRect().height + MARGIN;
                 img.style.top = top + 'px';
                 img.style.left = MARGIN + 'px';
                 img.style.width = (window.innerWidth - 2 * MARGIN) + 'px';
-                img.style.height = Math.max(window.innerHeight - top - MARGIN, 50) + 'px';
+                img.style.height = Math.max(window.innerHeight - top - bottom, 50) + 'px';
             }
 
             // Shuffle-bag: shows every image once in random order before repeating
             let queue = [];
-            function getRandomImage() {
-                if (queue.length === 0) {
-                    queue = [...imageArray];
-                    for (let i = queue.length - 1; i > 0; i--) {
-                        const j = Math.floor(Math.random() * (i + 1));
-                        [queue[i], queue[j]] = [queue[j], queue[i]];
-                    }
+            function shuffle() {
+                queue = [...imageArray];
+                for (let i = queue.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [queue[i], queue[j]] = [queue[j], queue[i]];
                 }
-                return queue.pop();
+            }
+            function nextImage() {
+                if (queue.length === 0) shuffle();
+                img.src = queue.pop();
             }
 
-            img.src = getRandomImage();
-            setInterval(() => { img.src = getRandomImage(); }, 3000);
+            let timer = null;
+            function restartTimer() {
+                clearInterval(timer);
+                timer = setInterval(nextImage, INTERVAL);
+            }
+
+            document.getElementById('btn-reshuffle').addEventListener('click', () => {
+                shuffle();
+                nextImage();
+                restartTimer();
+            });
+
+            nextImage();
+            restartTimer();
             document.body.appendChild(img);
 
             layout();
@@ -71,7 +144,5 @@
         })
         .catch(error => console.error('Could not load images.json:', error));
 </script>
-
-</div>
 
 </html>
