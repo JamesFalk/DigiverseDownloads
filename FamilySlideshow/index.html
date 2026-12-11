@@ -29,21 +29,36 @@
     fetch('images.json')
         .then(response => response.json())
         .then(imageArray => {
+            const container = document.querySelector('.container');
             const img = document.createElement('img');
-            const isLandscape = window.innerWidth > window.innerHeight;
-            let topValue = isLandscape ? "27%" : "11%";
-            img.style.cssText = `position: absolute; top: ${topValue}; left: 2.5%; width: 95%; height: 90%; object-fit: stretch;`;
+            const MARGIN = 10; // px gap around the image
+
+            // Fixed box from just below the header to the bottom of the screen.
+            // object-fit: contain scales the image to fill whichever dimension
+            // runs out first, without cropping or distorting it.
+            img.style.cssText = 'position: fixed; left: 0; width: 100vw; object-fit: contain; object-position: center;';
+
+            function layout() {
+                const headerBottom = container.getBoundingClientRect().bottom;
+                const top = Math.max(headerBottom, 0) + MARGIN;
+                img.style.top = top + 'px';
+                img.style.left = MARGIN + 'px';
+                img.style.width = (window.innerWidth - 2 * MARGIN) + 'px';
+                img.style.height = Math.max(window.innerHeight - top - MARGIN, 50) + 'px';
+            }
 
             function getRandomImage() {
                 return imageArray[Math.floor(Math.random() * imageArray.length)];}
 
             img.src = getRandomImage();
             setInterval(() => { img.src = getRandomImage(); }, 3000);
-            document.querySelector('.container').appendChild(img);
+            document.body.appendChild(img);
 
-            window.addEventListener('resize', () => {
-                topValue = window.innerWidth > window.innerHeight ? "27%" : "11%";
-                img.style.top = topValue;});})
+            layout();
+            window.addEventListener('resize', layout);
+            window.addEventListener('orientationchange', () => setTimeout(layout, 200));
+            window.addEventListener('load', layout); // header icon may finish loading late
+        })
         .catch(error => console.error('Could not load images.json:', error));
 </script>
 
