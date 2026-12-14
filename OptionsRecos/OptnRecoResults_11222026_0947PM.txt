@@ -1,0 +1,108 @@
+MARKET CONDITIONS: (Sunday | November 22, 2026 | 09:47 PM)
+Index: Up Nt Dn Odds Årn RSI Gravity
+SPY : 18% 35% 41% ntrl-dn -83 .24 (Crãsh)
+QQQ : 18% 29% 47% ntrl-dn -83 .25 (Crãsh)
+DIA : 12% 35% 47% ntrl-dn -79 .26 (Crãsh)
+BTC* : 12% 38% 46% ntrl-dn -70 .19 (Crãsh)
+ETH* : 12% 38% 46% ntrl-dn -68 .22 (Crãsh)
+SVIX : 29% 12% 53% dn -83 .25 (Crãsh)
+Indices Forecast Table:
+[Asset (Prsnt | Opts | tm mWP~mF | cWP~cF) | ENV | Arn | RSI]
+SVIX (15.4b | ——— | 1.08x |5d 1.6x~24.7b|1.5x~23.5b) |1:-1ƒivs| -83 |.25
+C_OIL (83.4b | ——— | 0.93x |3d 1.1x~89.1b|1.1x~93.2b) |2:1ƒivs| -73 |.32
+DIA (481b | ——— | 1.07x |5d 1.1x~530b|1.1x~523b) |1:-3ƒivs| -79 |.26
+GLD (323b | ——— | 1.03x |5d 1.2x~377b|1.2x~373b) |1:-2ƒivs| -85 |.23
+BTC* (60.6Kb | ——— | 1.11x |7d 1.2x~73.2Kb|1.2x~73.2Kb) |1:1ƒivs| -70 |.19
+COIN (102b | ——— | 0.90x |5d 1.4x~144b|1.4x~142b) |1:-1ƒivs| -83 |.19
+HOOD (62.2b | ——— | 1.01x |5d 1.3x~83.1b|1.3x~80.7b) |-1:-1ƒivs| -83 |.20
+REM (15.5b | ——— | 0.98x |5d 1.1x~16.8b|1.1x~16.8b) |1:1ƒivs| -70 |.22
+TPOR (29.3b | ——— | 1.08x |5d 1.2x~35.5b|1.2x~34.5b) |3:-3ƒivs| -77 |.36
+ONLN (52.8b | ——— | 1.07x |5d 1.1x~60.4b|1.1x~59.5b) |1:-3ƒivs| -85 |.33
+RETL (7.88b | ——— | 1.06x |5d 1.2x~9.74b|1.2x~9.53b) |2:-2ƒivs| -83 |.41
+PBJ (46.4b | ——— | 1.05x |5d 1.0x~48.3b|1.0x~48.1b) |3:-2ƒivs| -57 |.41
+HEAL (27.0b | ——— | 1.01x |5d 1.2x~31.7b|1.2x~31.2b) |-1:-2ƒivs| -83 |.26
+XLE (60.5b | ——— | 1.00x |5d 1.0x~62.5b|1.0x~62.3b) |3:1ƒivs| -73 |.34
+FMAT (53.6b | ——— | 1.06x |5d 1.1x~60.2b|1.1x~59.5b) |1:-2ƒivs| -83 |.29
+MADE (30.3b | ——— | 1.10x |5d 1.1x~33.8b|1.1x~33.2b) |1:-2ƒivs| -83 |.29
+ARTY (53.9b | ——— | 1.11x |5d 1.2x~66.6b|1.2x~64.3b) |2:-3ƒivs| -83 |.28
+QTUM (111b | ——— | 1.10x |5d 1.2x~132b|1.2x~129b) |1:-2ƒivs| -83 |.26
+BOTZ (27.3b | ——— | 1.09x |5d 1.2x~32.6b|1.2x~32.0b) |1:-2ƒivs| -83 |.21
+NLR (76.4b | ——— | 1.06x |5d 1.2x~92.3b|1.2x~89.8b) |1:-2ƒivs| -83 |.26
+DFEN (39.7b | ——— | 1.09x |5d 1.3x~51.0b|1.2x~48.6b) |2:-2ƒivs| -83 |.35
+MSOS (3.14b | ——— | 0.94x |5d 1.4x~4.39b|1.4x~4.35b) |1:-1ƒivs| -83 |.22
+Big Movers Forecast Table:
+[Asset (Prsnt | Opts | tm mWP~mF | cWP~cF) | ENV | Arn | RSI]
+HIMS (14.6b | ~19opts | 1.08x |5d 1.8x~26.0b|1.8x~25.9b) |1:1ƒivs| -85 |.19
+RGTI (7.14b | ~15opts | 1.03x |5d 1.7x~11.8b|1.6x~11.3b) |1:-1ƒivs| -85
+|.25
+UPST (15.7b | ~14opts | 1.03x |5d 1.5x~22.7b|1.4x~22.3b) |1:-1ƒivs| -85
+|.20
+QBTS (6.52b | ~12opts | 1.03x |5d 1.7x~11.0b|1.6x~10.4b) |-1:-1ƒivs| -85
+|.20
+GAP (20.9b | ~9opts | 1.09x |1d 1.0x~21.5b|1.1x~23.0b) |-1:3ƒivs| -28 |.46
+RCAT (1.79b | ~8opts | 1.15x |5d 2.5x~4.55b|2.3x~4.21b) |-1:-1ƒivs| -83
+|.18
+RUN (6.60b | ~8opts | 1.01x |5d 1.5x~9.93b|1.5x~9.60b) |2:-1ƒivs| -85 |.33
+JOBY (3.60b | ~7opts | 1.02x |5d 1.7x~6.03b|1.6x~5.73b) |1:-1ƒivs| -83 |.25
+SPCE (1.04b | ~6opts | 1.15x |5d 2.7x~2.80b|2.6x~2.68b) |-1:1ƒivs| -83 |.19
+QUBT (4.40b | ~6opts | 1.04x |5d 1.5x~6.49b|1.4x~6.28b) |1:-1ƒivs| -85 |.23
+ONDS (3.76b | ~6opts | 1.06x |5d 1.5x~5.82b|1.5x~5.56b) |1:-1ƒivs| -83 |.26
+ACHR (2.91b | ~5opts | 1.08x |5d 1.6x~4.60b|1.5x~4.33b) |1:-1ƒivs| -83 |.27
+EPD (35.8b | ~5opts | 1.02x |15d 1.0x~36.7b|1.0x~34.6b) |3:-1ƒivs| -73 |.39
+AAL (11.9b | ~5opts | 1.09x |1d 1.0x~12.3b|1.1x~13.4b) |3:-2ƒivs| -85 |.38
+SOUN (2.61b | ~4opts | 1.03x |5d 1.6x~4.27b|1.6x~4.20b) |-1:-1ƒivs| -83
+|.10
+LCID (2.50b | ~3opts | 1.08x |5d 1.4x~3.42b|1.3x~3.27b) |1:-1ƒivs| -78 |.33
+TMC (1.52b | ~3opts | 1.08x |5d 1.7x~2.55b|1.6x~2.40b) |1:-1ƒivs| -82 |.24
+BBAI (1.58b | ~2opts | 1.07x |5d 1.5x~2.40b|1.5x~2.37b) |1:1ƒivs| -85 |.24
+AMC (2.57b | ~2opts | 1.02x |5d 1.4x~3.48b|1.3x~3.38b) |3:-3ƒivs| -80 |.33
+LAC (1.27b | ~2opts | 1.08x |5d 1.5x~1.96b|1.5x~1.94b) |1:1ƒivs| -78 |.17
+UNG (10.6b | ~2opts | 1.10x |0d 1.0x~10.6b|0.9x~9.36b) |4:5ƒivs| 15 |.58
+PLUG (95.6cb | ~1opts | 1.07x |5d 1.5x~1.41b|1.5x~1.41b) |-1:1ƒivs| -75
+|.24
+OPEN (1.30b | ~1opts | 1.08x |1d 1.0x~1.35b|1.2x~1.58b) |1:2ƒivs| 61 |.36
+SOC (52.0cb | ~1opts | 1.21x |5d 3.3x~1.73b|3.8x~1.97b) |2:1ƒivs| -73 |.10
+
+
+ChampWinJim's Daily Options Recos
+Sunday | November 22, 2026 | 09:47 PM
+Active Filter: ≥ 70% Forecast Win Rates and/or Best Forecasts <$>
+
+( (+) ) =by Fri Nov 27  ( (+)+) =by Fri Dec 04  ( ( ) ) x =MissedTwoWeeksOut+ ?=no data
+
+
+
+(| [1-Single-Locked Calls] |)
+
+(| [AAL, RSI (s) #5wk | 4 : 1 : 0 | 12.0C, $0.35, 67 | 76% m69) | 100.0% Forecast Win] <$> |)  +
+
+[( (+) ) 1 (100%) by Friday Nov 27 
+ [( (+)+)  1 (100%) by Friday Dec 04 
+  ( ( ) ) x  0 (0%) MissedTWO+]]
+   (s) σ-on hits by Fri Dec 04: 1/1 (100%)   plain: —
+
+
+
+
+(( [2-Double-Locked Puts] ))
+
+(( [SERV, FractDim (s) #5wk | 5 : 1 : 0 | 2.0P, $0.11, 70 | 79% m70) | 100.0% Forecast Win] <$> ))  x
+(( [AMC, Auto (s) #5wk | 2 : 1 : 0 | 2.5P, $0.08, 57 | 68% m63) | 100.0% Forecast Win] <$> ))  x
+
+[( (+) ) 0 (0%) by Friday Nov 27 
+ [( (+)+)  0 (0%) by Friday Dec 04 
+  ( ( ) ) x  2 (100%) MissedTWO+]]
+   (s) σ-on hits by Fri Dec 04: 0/2 (0%)   plain: —
+
+
+
+
+(| [2-Single-Locked Puts] |)
+
+(| [TMC, Abroon (s) #5wk | 1 : 1 : 0 | 1.5P, $0.10, 71 | 78% m73) | 100.0% Forecast Win] |)  x
+(| [F, Auto_inv (s) #5wk | 1 : 1 : 0 | 11.0P, $0.17, 52 | 66% m61) | 100.0% Forecast Win] |)  x
+
+[( (+) ) 0 (0%) by Friday Nov 27 
+ [( (+)+)  0 (0%) by Friday Dec 04 
+  ( ( ) ) x  2 (100%) MissedTWO+]]
+   (s) σ-on hits by Fri Dec 04: 0/2 (0%)   plain: —
