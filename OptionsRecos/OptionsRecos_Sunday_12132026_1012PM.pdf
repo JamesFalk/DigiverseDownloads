@@ -1,0 +1,4387 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R /F5 7 0 R /F6 37 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Contents 531 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Symbol /Name /F5 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Contents 532 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/%5EVIX)
+>> /Border [ 0 0 0 ] /Rect [ 369.33 576 423.77 588 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/VIX)
+>> /Border [ 0 0 0 ] /Rect [ 429.33 576 470.44 588 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=VIX+OR+CBOE+OR+%22volatility+index%22+OR+%22market+volatility%22+OR+%22fear+gauge%22+-dear&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 476 576 517.11 588 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 564 115.01 576 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 564 166.11 576 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 564 224.46 576 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 564 286.15 576 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/%5EVIX)
+>> /Border [ 0 0 0 ] /Rect [ 432.33 524 486.77 536 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/VIX)
+>> /Border [ 0 0 0 ] /Rect [ 492.33 524 533.44 536 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=VIX+OR+CBOE+OR+%22volatility+index%22+OR+%22market+volatility%22+OR+%22fear+gauge%22+-dear&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 512 101.11 524 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 512 161.68 524 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 512 212.78 524 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 512 271.13 524 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 512 332.82 524 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/%5EVIX)
+>> /Border [ 0 0 0 ] /Rect [ 369.33 472 423.77 484 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/VIX)
+>> /Border [ 0 0 0 ] /Rect [ 429.33 472 470.44 484 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=VIX+OR+CBOE+OR+%22volatility+index%22+OR+%22market+volatility%22+OR+%22fear+gauge%22+-dear&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 476 472 517.11 484 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 460 115.01 472 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 460 166.11 472 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 460 224.46 472 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 460 286.15 472 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/%5EVIX)
+>> /Border [ 0 0 0 ] /Rect [ 225.33 420 279.77 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/VIX)
+>> /Border [ 0 0 0 ] /Rect [ 285.33 420 326.44 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=VIX+OR+CBOE+OR+%22volatility+index%22+OR+%22market+volatility%22+OR+%22fear+gauge%22+-dear&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 332 420 373.11 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 378.67 420 433.68 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 439.24 420 484.78 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 490.34 420 543.13 432 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/$VIX/options)
+>> /Border [ 0 0 0 ] /Rect [ 60 408 116.13 420 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/BaseFont /ZapfDingbats /Name /F6 /Subtype /Type1 /Type /Font
+>>
+endobj
+38 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/ETH)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 329.5 373.88 341.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/ETH-USD)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 329.5 433.88 341.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/ethereum)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 329.5 480.55 341.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=ETH+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 329.5 527.22 341.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EETHUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 317.5 115.01 329.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EETHUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 317.5 164.46 329.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EETHUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 170.02 317.5 215.56 329.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/SOL)
+>> /Border [ 0 0 0 ] /Rect [ 369.33 277.5 409.88 289.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SOL-USD)
+>> /Border [ 0 0 0 ] /Rect [ 415.44 277.5 469.88 289.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/solana)
+>> /Border [ 0 0 0 ] /Rect [ 475.44 277.5 516.55 289.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SOL+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 265.5 101.11 277.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 265.5 161.68 277.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5ESOLUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 265.5 211.13 277.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 216.69 265.5 262.23 277.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/BTC)
+>> /Border [ 0 0 0 ] /Rect [ 504.33 225.5 544.88 237.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BTC-USD)
+>> /Border [ 0 0 0 ] /Rect [ 60 213.5 114.44 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/bitcoin)
+>> /Border [ 0 0 0 ] /Rect [ 120 213.5 161.11 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BTC+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 213.5 207.78 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBTCUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 213.5 268.35 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EBTCUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 213.5 317.8 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBTCUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 213.5 368.9 225.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/BNB)
+>> /Border [ 0 0 0 ] /Rect [ 495.33 173.5 535.88 185.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BNB-USD)
+>> /Border [ 0 0 0 ] /Rect [ 60 161.5 114.44 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/binancecoin)
+>> /Border [ 0 0 0 ] /Rect [ 120 161.5 161.11 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BNB+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 161.5 207.78 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBNBUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 161.5 268.35 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EBNBUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 161.5 317.8 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBNBUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 161.5 368.9 173.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/HYPE)
+>> /Border [ 0 0 0 ] /Rect [ 414.33 121.5 454.88 133.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HYPE32196-USD)
+>> /Border [ 0 0 0 ] /Rect [ 460.44 121.5 514.88 133.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/hyperliquid)
+>> /Border [ 0 0 0 ] /Rect [ 60 109.5 101.11 121.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HYPE+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 109.5 147.78 121.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EHYPEUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 109.5 208.35 121.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EHYPEUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 109.5 257.8 121.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EHYPEUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 263.36 109.5 308.9 121.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/UPST)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 69.5 436.88 81.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/UPST)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 69.5 496.88 81.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/UPST)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 69.5 543.55 81.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=UPST+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 57.5 101.11 69.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UPST/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 57.5 161.68 69.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UPST/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 57.5 212.78 69.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UPST/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 57.5 271.13 69.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UPST/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 57.5 332.82 69.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/Annots [ 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 
+  19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 
+  29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 38 0 R 39 0 R 
+  40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 
+  50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 
+  60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 
+  70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 
+  80 0 R ] /Contents 533 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/NOK)
+>> /Border [ 0 0 0 ] /Rect [ 378.33 703 418.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/NOK)
+>> /Border [ 0 0 0 ] /Rect [ 424.44 703 478.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/NOK)
+>> /Border [ 0 0 0 ] /Rect [ 484.44 703 525.55 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=NOK+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 691 101.11 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/NOK/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 691 161.68 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/NOK/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 691 212.78 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/NOK/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 691 271.13 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/NOK/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 691 332.82 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 252.33 639 292.88 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 298.44 639 352.88 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 358.44 639 399.55 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=CCL+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 405.11 639 446.22 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 451.78 639 506.79 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+95 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 60 627 105.54 639 ] /Subtype /Link /Type /Annot
+>>
+endobj
+96 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 111.1 627 163.89 639 ] /Subtype /Link /Type /Annot
+>>
+endobj
+97 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/options)
+>> /Border [ 0 0 0 ] /Rect [ 169.45 627 225.58 639 ] /Subtype /Link /Type /Annot
+>>
+endobj
+98 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 587 373.88 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+99 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 587 433.88 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+100 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 587 480.55 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+101 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HIMS+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 587 527.22 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+102 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 575 115.01 587 ] /Subtype /Link /Type /Annot
+>>
+endobj
+103 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 575 166.11 587 ] /Subtype /Link /Type /Annot
+>>
+endobj
+104 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 575 224.46 587 ] /Subtype /Link /Type /Annot
+>>
+endobj
+105 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 575 286.15 587 ] /Subtype /Link /Type /Annot
+>>
+endobj
+106 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/GME)
+>> /Border [ 0 0 0 ] /Rect [ 405.33 535 443.29 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+107 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/GME)
+>> /Border [ 0 0 0 ] /Rect [ 451.44 535 502.92 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+108 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/GME)
+>> /Border [ 0 0 0 ] /Rect [ 511.44 535 549.22 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+109 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=GME+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 523 101.11 535 ] /Subtype /Link /Type /Annot
+>>
+endobj
+110 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 523 161.68 535 ] /Subtype /Link /Type /Annot
+>>
+endobj
+111 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 523 212.78 535 ] /Subtype /Link /Type /Annot
+>>
+endobj
+112 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 523 271.13 535 ] /Subtype /Link /Type /Annot
+>>
+endobj
+113 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 523 332.82 535 ] /Subtype /Link /Type /Annot
+>>
+endobj
+114 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/U)
+>> /Border [ 0 0 0 ] /Rect [ 306.33 471 346.88 483 ] /Subtype /Link /Type /Annot
+>>
+endobj
+115 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/U)
+>> /Border [ 0 0 0 ] /Rect [ 352.44 471 406.88 483 ] /Subtype /Link /Type /Annot
+>>
+endobj
+116 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/U)
+>> /Border [ 0 0 0 ] /Rect [ 412.44 471 453.55 483 ] /Subtype /Link /Type /Annot
+>>
+endobj
+117 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=U+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 459.11 471 500.22 483 ] /Subtype /Link /Type /Annot
+>>
+endobj
+118 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 459 115.01 471 ] /Subtype /Link /Type /Annot
+>>
+endobj
+119 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 459 166.11 471 ] /Subtype /Link /Type /Annot
+>>
+endobj
+120 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 459 224.46 471 ] /Subtype /Link /Type /Annot
+>>
+endobj
+121 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 459 286.15 471 ] /Subtype /Link /Type /Annot
+>>
+endobj
+122 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/LCID)
+>> /Border [ 0 0 0 ] /Rect [ 504.33 419 544.88 431 ] /Subtype /Link /Type /Annot
+>>
+endobj
+123 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/LCID)
+>> /Border [ 0 0 0 ] /Rect [ 60 407 114.44 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+124 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/LCID)
+>> /Border [ 0 0 0 ] /Rect [ 120 407 161.11 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+125 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=LCID+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 407 207.78 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+126 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LCID/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 407 268.35 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+127 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LCID/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 407 319.45 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+128 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LCID/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 325.01 407 377.8 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+129 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LCID/options)
+>> /Border [ 0 0 0 ] /Rect [ 383.36 407 439.49 419 ] /Subtype /Link /Type /Annot
+>>
+endobj
+130 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/QUBT)
+>> /Border [ 0 0 0 ] /Rect [ 504.33 367 544.88 379 ] /Subtype /Link /Type /Annot
+>>
+endobj
+131 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/QUBT)
+>> /Border [ 0 0 0 ] /Rect [ 60 355 114.44 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+132 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/QUBT)
+>> /Border [ 0 0 0 ] /Rect [ 120 355 161.11 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+133 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=QUBT+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 355 207.78 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+134 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QUBT/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 355 268.35 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+135 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QUBT/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 355 319.45 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+136 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QUBT/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 325.01 355 377.8 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+137 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QUBT/options)
+>> /Border [ 0 0 0 ] /Rect [ 383.36 355 439.49 367 ] /Subtype /Link /Type /Annot
+>>
+endobj
+138 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RIG)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 315 481.88 327 ] /Subtype /Link /Type /Annot
+>>
+endobj
+139 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RIG)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 315 541.88 327 ] /Subtype /Link /Type /Annot
+>>
+endobj
+140 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RIG)
+>> /Border [ 0 0 0 ] /Rect [ 60 303 101.11 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+141 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RIG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 303 147.78 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+142 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RIG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 303 208.35 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+143 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RIG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 303 259.45 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+144 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RIG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 303 317.8 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+145 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RIG/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 303 379.49 315 ] /Subtype /Link /Type /Annot
+>>
+endobj
+146 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 263 436.88 275 ] /Subtype /Link /Type /Annot
+>>
+endobj
+147 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 263 496.88 275 ] /Subtype /Link /Type /Annot
+>>
+endobj
+148 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 263 543.55 275 ] /Subtype /Link /Type /Annot
+>>
+endobj
+149 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=LUNR+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 251 101.11 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+150 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 251 161.68 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+151 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 251 212.78 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+152 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 251 271.13 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+153 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 251 332.82 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+154 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/SOL)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 211 373.88 223 ] /Subtype /Link /Type /Annot
+>>
+endobj
+155 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SOL-USD)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 211 433.88 223 ] /Subtype /Link /Type /Annot
+>>
+endobj
+156 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/solana)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 211 480.55 223 ] /Subtype /Link /Type /Annot
+>>
+endobj
+157 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SOL+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 211 527.22 223 ] /Subtype /Link /Type /Annot
+>>
+endobj
+158 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 199 115.01 211 ] /Subtype /Link /Type /Annot
+>>
+endobj
+159 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5ESOLUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 199 164.46 211 ] /Subtype /Link /Type /Annot
+>>
+endobj
+160 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 170.02 199 215.56 211 ] /Subtype /Link /Type /Annot
+>>
+endobj
+161 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/CMCSA)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 159 436.88 171 ] /Subtype /Link /Type /Annot
+>>
+endobj
+162 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/CMCSA)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 159 496.88 171 ] /Subtype /Link /Type /Annot
+>>
+endobj
+163 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/CMCSA)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 159 543.55 171 ] /Subtype /Link /Type /Annot
+>>
+endobj
+164 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=CMCSA+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 147 101.11 159 ] /Subtype /Link /Type /Annot
+>>
+endobj
+165 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMCSA/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 147 161.68 159 ] /Subtype /Link /Type /Annot
+>>
+endobj
+166 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMCSA/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 147 212.78 159 ] /Subtype /Link /Type /Annot
+>>
+endobj
+167 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMCSA/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 147 271.13 159 ] /Subtype /Link /Type /Annot
+>>
+endobj
+168 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMCSA/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 147 332.82 159 ] /Subtype /Link /Type /Annot
+>>
+endobj
+169 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/XRP)
+>> /Border [ 0 0 0 ] /Rect [ 288.33 107 328.88 119 ] /Subtype /Link /Type /Annot
+>>
+endobj
+170 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/XRP-USD)
+>> /Border [ 0 0 0 ] /Rect [ 334.44 107 388.88 119 ] /Subtype /Link /Type /Annot
+>>
+endobj
+171 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/ripple)
+>> /Border [ 0 0 0 ] /Rect [ 394.44 107 435.55 119 ] /Subtype /Link /Type /Annot
+>>
+endobj
+172 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=XRP+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 441.11 107 482.22 119 ] /Subtype /Link /Type /Annot
+>>
+endobj
+173 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EXRPUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 487.78 107 542.79 119 ] /Subtype /Link /Type /Annot
+>>
+endobj
+174 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EXRPUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 60 95 103.89 107 ] /Subtype /Link /Type /Annot
+>>
+endobj
+175 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EXRPUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 109.45 95 154.99 107 ] /Subtype /Link /Type /Annot
+>>
+endobj
+176 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/AAL)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 55 373.88 67 ] /Subtype /Link /Type /Annot
+>>
+endobj
+177 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/AAL)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 55 433.88 67 ] /Subtype /Link /Type /Annot
+>>
+endobj
+178 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/AAL)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 55 480.55 67 ] /Subtype /Link /Type /Annot
+>>
+endobj
+179 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=AAL+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 55 527.22 67 ] /Subtype /Link /Type /Annot
+>>
+endobj
+180 0 obj
+<<
+/Annots [ 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 
+  92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 
+  102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 
+  112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 
+  122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 
+  132 0 R 133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 
+  142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 148 0 R 149 0 R 150 0 R 151 0 R 
+  152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 
+  162 0 R 163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 168 0 R 169 0 R 170 0 R 171 0 R 
+  172 0 R 173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 179 0 R ] /Contents 534 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+181 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AAL/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 720 115.01 732 ] /Subtype /Link /Type /Annot
+>>
+endobj
+182 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AAL/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 720 166.11 732 ] /Subtype /Link /Type /Annot
+>>
+endobj
+183 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AAL/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 720 224.46 732 ] /Subtype /Link /Type /Annot
+>>
+endobj
+184 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AAL/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 720 286.15 732 ] /Subtype /Link /Type /Annot
+>>
+endobj
+185 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/BYND)
+>> /Border [ 0 0 0 ] /Rect [ 432.33 675 472.88 687 ] /Subtype /Link /Type /Annot
+>>
+endobj
+186 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BYND)
+>> /Border [ 0 0 0 ] /Rect [ 478.44 675 532.88 687 ] /Subtype /Link /Type /Annot
+>>
+endobj
+187 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/BYND)
+>> /Border [ 0 0 0 ] /Rect [ 60 663 101.11 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+188 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BYND+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 663 147.78 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+189 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BYND/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 663 208.35 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+190 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BYND/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 663 259.45 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+191 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BYND/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 663 317.8 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+192 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BYND/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 663 379.49 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+193 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/USAR)
+>> /Border [ 0 0 0 ] /Rect [ 459.33 623 499.88 635 ] /Subtype /Link /Type /Annot
+>>
+endobj
+194 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/USAR)
+>> /Border [ 0 0 0 ] /Rect [ 60 611 114.44 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+195 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/USAR)
+>> /Border [ 0 0 0 ] /Rect [ 120 611 161.11 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+196 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=USAR+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 611 207.78 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+197 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/USAR/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 611 268.35 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+198 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/USAR/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 611 319.45 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+199 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/USAR/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 325.01 611 377.8 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+200 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/USAR/options)
+>> /Border [ 0 0 0 ] /Rect [ 383.36 611 439.49 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+201 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 571 481.88 583 ] /Subtype /Link /Type /Annot
+>>
+endobj
+202 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 571 541.88 583 ] /Subtype /Link /Type /Annot
+>>
+endobj
+203 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 60 559 101.11 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+204 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=CMG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 559 147.78 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+205 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 559 208.35 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+206 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 559 259.45 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+207 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 559 317.8 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+208 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 559 379.49 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+209 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 468.33 519 508.88 531 ] /Subtype /Link /Type /Annot
+>>
+endobj
+210 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 60 507 114.44 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+211 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 120 507 161.11 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+212 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RGTI+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 507 207.78 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+213 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 507 268.35 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+214 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 507 319.45 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+215 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 325.01 507 377.8 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+216 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/options)
+>> /Border [ 0 0 0 ] /Rect [ 383.36 507 439.49 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+217 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 378.33 467 418.88 479 ] /Subtype /Link /Type /Annot
+>>
+endobj
+218 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 424.44 467 478.88 479 ] /Subtype /Link /Type /Annot
+>>
+endobj
+219 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 484.44 467 525.55 479 ] /Subtype /Link /Type /Annot
+>>
+endobj
+220 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SIRI+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 455 101.11 467 ] /Subtype /Link /Type /Annot
+>>
+endobj
+221 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 455 161.68 467 ] /Subtype /Link /Type /Annot
+>>
+endobj
+222 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 455 212.78 467 ] /Subtype /Link /Type /Annot
+>>
+endobj
+223 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 455 271.13 467 ] /Subtype /Link /Type /Annot
+>>
+endobj
+224 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 455 332.82 467 ] /Subtype /Link /Type /Annot
+>>
+endobj
+225 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 459.33 415 499.88 427 ] /Subtype /Link /Type /Annot
+>>
+endobj
+226 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 60 403 114.44 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+227 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 120 403 161.11 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+228 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=KGC+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 403 207.78 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+229 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 403 268.35 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+230 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 403 319.45 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+231 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 325.01 403 377.8 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+232 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/options)
+>> /Border [ 0 0 0 ] /Rect [ 383.36 403 439.49 415 ] /Subtype /Link /Type /Annot
+>>
+endobj
+233 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 363 436.88 375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+234 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 363 496.88 375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+235 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 363 543.55 375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+236 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=GLXY+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 351 101.11 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+237 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 351 161.68 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+238 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 351 212.78 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+239 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 351 271.13 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+240 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 351 332.82 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+241 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/TMC)
+>> /Border [ 0 0 0 ] /Rect [ 369.33 311 409.88 323 ] /Subtype /Link /Type /Annot
+>>
+endobj
+242 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/TMC)
+>> /Border [ 0 0 0 ] /Rect [ 415.44 311 469.88 323 ] /Subtype /Link /Type /Annot
+>>
+endobj
+243 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/TMC)
+>> /Border [ 0 0 0 ] /Rect [ 475.44 311 516.55 323 ] /Subtype /Link /Type /Annot
+>>
+endobj
+244 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=TMC+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 299 101.11 311 ] /Subtype /Link /Type /Annot
+>>
+endobj
+245 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/TMC/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 299 161.68 311 ] /Subtype /Link /Type /Annot
+>>
+endobj
+246 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/TMC/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 299 212.78 311 ] /Subtype /Link /Type /Annot
+>>
+endobj
+247 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/TMC/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 299 271.13 311 ] /Subtype /Link /Type /Annot
+>>
+endobj
+248 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/TMC/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 299 332.82 311 ] /Subtype /Link /Type /Annot
+>>
+endobj
+249 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/PFE)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 259 436.88 271 ] /Subtype /Link /Type /Annot
+>>
+endobj
+250 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/PFE)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 259 496.88 271 ] /Subtype /Link /Type /Annot
+>>
+endobj
+251 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/PFE)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 259 543.55 271 ] /Subtype /Link /Type /Annot
+>>
+endobj
+252 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=PFE+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 247 101.11 259 ] /Subtype /Link /Type /Annot
+>>
+endobj
+253 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PFE/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 247 161.68 259 ] /Subtype /Link /Type /Annot
+>>
+endobj
+254 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PFE/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 247 212.78 259 ] /Subtype /Link /Type /Annot
+>>
+endobj
+255 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PFE/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 247 271.13 259 ] /Subtype /Link /Type /Annot
+>>
+endobj
+256 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PFE/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 247 332.82 259 ] /Subtype /Link /Type /Annot
+>>
+endobj
+257 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 207 481.88 219 ] /Subtype /Link /Type /Annot
+>>
+endobj
+258 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 207 541.88 219 ] /Subtype /Link /Type /Annot
+>>
+endobj
+259 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 60 195 101.11 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+260 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=UNG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 195 147.78 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+261 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 195 208.35 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+262 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 195 259.45 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+263 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 195 317.8 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+264 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 195 379.49 207 ] /Subtype /Link /Type /Annot
+>>
+endobj
+265 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/GME)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 155 436.88 167 ] /Subtype /Link /Type /Annot
+>>
+endobj
+266 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/GME)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 155 496.88 167 ] /Subtype /Link /Type /Annot
+>>
+endobj
+267 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/GME)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 155 543.55 167 ] /Subtype /Link /Type /Annot
+>>
+endobj
+268 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=GME+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 143 101.11 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+269 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 143 161.68 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+270 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 143 212.78 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+271 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 143 271.13 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+272 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 143 332.82 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+273 0 obj
+<<
+/Annots [ 181 0 R 182 0 R 183 0 R 184 0 R 185 0 R 186 0 R 187 0 R 188 0 R 189 0 R 190 0 R 
+  191 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 
+  201 0 R 202 0 R 203 0 R 204 0 R 205 0 R 206 0 R 207 0 R 208 0 R 209 0 R 210 0 R 
+  211 0 R 212 0 R 213 0 R 214 0 R 215 0 R 216 0 R 217 0 R 218 0 R 219 0 R 220 0 R 
+  221 0 R 222 0 R 223 0 R 224 0 R 225 0 R 226 0 R 227 0 R 228 0 R 229 0 R 230 0 R 
+  231 0 R 232 0 R 233 0 R 234 0 R 235 0 R 236 0 R 237 0 R 238 0 R 239 0 R 240 0 R 
+  241 0 R 242 0 R 243 0 R 244 0 R 245 0 R 246 0 R 247 0 R 248 0 R 249 0 R 250 0 R 
+  251 0 R 252 0 R 253 0 R 254 0 R 255 0 R 256 0 R 257 0 R 258 0 R 259 0 R 260 0 R 
+  261 0 R 262 0 R 263 0 R 264 0 R 265 0 R 266 0 R 267 0 R 268 0 R 269 0 R 270 0 R 
+  271 0 R 272 0 R ] /Contents 535 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+274 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 216.33 715 256.88 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+275 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 262.44 715 316.88 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+276 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/CMG)
+>> /Border [ 0 0 0 ] /Rect [ 322.44 715 363.55 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+277 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=CMG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 369.11 715 410.22 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+278 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 415.78 715 470.79 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+279 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 476.35 715 521.89 727 ] /Subtype /Link /Type /Annot
+>>
+endobj
+280 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 60 703 112.79 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+281 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CMG/options)
+>> /Border [ 0 0 0 ] /Rect [ 118.35 703 174.48 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+282 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RKT)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 663 373.88 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+283 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RKT)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 663 433.88 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+284 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RKT)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 663 480.55 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+285 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RKT+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 663 527.22 675 ] /Subtype /Link /Type /Annot
+>>
+endobj
+286 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RKT/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 651 115.01 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+287 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RKT/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 651 166.11 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+288 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RKT/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 651 224.46 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+289 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RKT/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 651 286.15 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+290 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/EPD)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 611 481.88 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+291 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/EPD)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 611 541.88 623 ] /Subtype /Link /Type /Annot
+>>
+endobj
+292 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/EPD)
+>> /Border [ 0 0 0 ] /Rect [ 60 599 101.11 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+293 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=EPD+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 599 147.78 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+294 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/EPD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 599 208.35 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+295 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/EPD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 599 259.45 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+296 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/EPD/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 599 317.8 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+297 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/EPD/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 599 379.49 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+298 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/BB)
+>> /Border [ 0 0 0 ] /Rect [ 378.33 559 418.88 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+299 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BB)
+>> /Border [ 0 0 0 ] /Rect [ 424.44 559 478.88 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+300 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/BB)
+>> /Border [ 0 0 0 ] /Rect [ 484.44 559 525.55 571 ] /Subtype /Link /Type /Annot
+>>
+endobj
+301 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BB+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 547 101.11 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+302 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BB/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 547 161.68 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+303 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BB/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 547 212.78 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+304 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BB/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 547 271.13 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+305 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/BB/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 547 332.82 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+306 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/KHC)
+>> /Border [ 0 0 0 ] /Rect [ 405.33 507 443.29 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+307 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/KHC)
+>> /Border [ 0 0 0 ] /Rect [ 451.44 507 502.92 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+308 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/KHC)
+>> /Border [ 0 0 0 ] /Rect [ 511.44 507 549.22 519 ] /Subtype /Link /Type /Annot
+>>
+endobj
+309 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=KHC+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 495 101.11 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+310 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KHC/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 495 161.68 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+311 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KHC/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 495 212.78 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+312 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KHC/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 495 271.13 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+313 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KHC/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 495 332.82 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+314 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/U)
+>> /Border [ 0 0 0 ] /Rect [ 216.33 443 256.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+315 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/U)
+>> /Border [ 0 0 0 ] /Rect [ 262.44 443 316.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+316 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/U)
+>> /Border [ 0 0 0 ] /Rect [ 322.44 443 363.55 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+317 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=U+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 369.11 443 410.22 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+318 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 415.78 443 470.79 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+319 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 476.35 443 521.89 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+320 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 60 431 112.79 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+321 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/U/options)
+>> /Border [ 0 0 0 ] /Rect [ 118.35 431 174.48 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+322 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 391 481.88 403 ] /Subtype /Link /Type /Annot
+>>
+endobj
+323 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 391 541.88 403 ] /Subtype /Link /Type /Annot
+>>
+endobj
+324 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/GLXY)
+>> /Border [ 0 0 0 ] /Rect [ 60 379 101.11 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+325 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=GLXY+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 379 147.78 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+326 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 379 208.35 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+327 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 379 259.45 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+328 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 379 317.8 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+329 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GLXY/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 379 379.49 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+330 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/QBTS)
+>> /Border [ 0 0 0 ] /Rect [ 369.33 339 409.88 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+331 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/QBTS)
+>> /Border [ 0 0 0 ] /Rect [ 415.44 339 469.88 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+332 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/QBTS)
+>> /Border [ 0 0 0 ] /Rect [ 475.44 339 516.55 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+333 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=QBTS+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 327 101.11 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+334 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QBTS/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 327 161.68 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+335 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QBTS/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 327 212.78 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+336 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QBTS/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 327 271.13 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+337 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/QBTS/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 327 332.82 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+338 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/BNB)
+>> /Border [ 0 0 0 ] /Rect [ 306.33 287 346.88 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+339 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BNB-USD)
+>> /Border [ 0 0 0 ] /Rect [ 352.44 287 406.88 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+340 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/binancecoin)
+>> /Border [ 0 0 0 ] /Rect [ 412.44 287 453.55 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+341 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BNB+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 459.11 287 500.22 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+342 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBNBUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 275 115.01 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+343 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EBNBUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 275 164.46 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+344 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBNBUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 170.02 275 215.56 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+345 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/AEO)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 235 481.88 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+346 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/AEO)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 235 541.88 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+347 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/AEO)
+>> /Border [ 0 0 0 ] /Rect [ 60 223 101.11 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+348 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=AEO+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 223 147.78 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+349 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AEO/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 223 208.35 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+350 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AEO/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 223 259.45 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+351 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AEO/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 223 317.8 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+352 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/AEO/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 223 379.49 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+353 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/HL)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 183 373.88 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+354 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HL)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 183 433.88 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+355 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/HL)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 183 480.55 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+356 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HL+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 183 527.22 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+357 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HL/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 171 115.01 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+358 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HL/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 171 166.11 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+359 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HL/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 171 224.46 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+360 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HL/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 171 286.15 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+361 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RUN)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 131 481.88 143 ] /Subtype /Link /Type /Annot
+>>
+endobj
+362 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RUN)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 131 541.88 143 ] /Subtype /Link /Type /Annot
+>>
+endobj
+363 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RUN)
+>> /Border [ 0 0 0 ] /Rect [ 60 119 101.11 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+364 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RUN+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 119 147.78 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+365 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RUN/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 119 208.35 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+366 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RUN/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 119 259.45 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+367 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RUN/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 119 317.8 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+368 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RUN/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 119 379.49 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+369 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/DKNG)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 79 481.88 91 ] /Subtype /Link /Type /Annot
+>>
+endobj
+370 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/DKNG)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 79 541.88 91 ] /Subtype /Link /Type /Annot
+>>
+endobj
+371 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/DKNG)
+>> /Border [ 0 0 0 ] /Rect [ 60 67 101.11 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+372 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=DKNG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 67 147.78 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+373 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/DKNG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 67 208.35 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+374 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/DKNG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 67 259.45 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+375 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/DKNG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 67 317.8 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+376 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/DKNG/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 67 379.49 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+377 0 obj
+<<
+/Annots [ 274 0 R 275 0 R 276 0 R 277 0 R 278 0 R 279 0 R 280 0 R 281 0 R 282 0 R 283 0 R 
+  284 0 R 285 0 R 286 0 R 287 0 R 288 0 R 289 0 R 290 0 R 291 0 R 292 0 R 293 0 R 
+  294 0 R 295 0 R 296 0 R 297 0 R 298 0 R 299 0 R 300 0 R 301 0 R 302 0 R 303 0 R 
+  304 0 R 305 0 R 306 0 R 307 0 R 308 0 R 309 0 R 310 0 R 311 0 R 312 0 R 313 0 R 
+  314 0 R 315 0 R 316 0 R 317 0 R 318 0 R 319 0 R 320 0 R 321 0 R 322 0 R 323 0 R 
+  324 0 R 325 0 R 326 0 R 327 0 R 328 0 R 329 0 R 330 0 R 331 0 R 332 0 R 333 0 R 
+  334 0 R 335 0 R 336 0 R 337 0 R 338 0 R 339 0 R 340 0 R 341 0 R 342 0 R 343 0 R 
+  344 0 R 345 0 R 346 0 R 347 0 R 348 0 R 349 0 R 350 0 R 351 0 R 352 0 R 353 0 R 
+  354 0 R 355 0 R 356 0 R 357 0 R 358 0 R 359 0 R 360 0 R 361 0 R 362 0 R 363 0 R 
+  364 0 R 365 0 R 366 0 R 367 0 R 368 0 R 369 0 R 370 0 R 371 0 R 372 0 R 373 0 R 
+  374 0 R 375 0 R 376 0 R ] /Contents 536 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+378 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 703 436.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+379 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 703 496.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+380 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RGTI)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 703 543.55 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+381 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RGTI+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 691 101.11 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+382 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 691 161.68 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+383 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 691 212.78 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+384 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 691 271.13 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+385 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RGTI/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 691 332.82 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+386 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 651 436.88 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+387 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 651 496.88 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+388 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/KGC)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 651 543.55 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+389 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=KGC+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 639 101.11 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+390 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 639 161.68 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+391 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 639 212.78 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+392 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 639 271.13 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+393 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/KGC/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 639 332.82 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+394 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/HYPE)
+>> /Border [ 0 0 0 ] /Rect [ 504.33 599 544.88 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+395 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HYPE32196-USD)
+>> /Border [ 0 0 0 ] /Rect [ 60 587 114.44 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+396 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/hyperliquid)
+>> /Border [ 0 0 0 ] /Rect [ 120 587 161.11 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+397 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HYPE+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 166.67 587 207.78 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+398 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EHYPEUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 213.34 587 268.35 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+399 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EHYPEUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 273.91 587 317.8 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+400 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EHYPEUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 587 368.9 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+401 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/BTC)
+>> /Border [ 0 0 0 ] /Rect [ 144.33 535 184.88 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+402 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/BTC-USD)
+>> /Border [ 0 0 0 ] /Rect [ 190.44 535 244.88 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+403 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/bitcoin)
+>> /Border [ 0 0 0 ] /Rect [ 250.44 535 291.55 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+404 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=BTC+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 297.11 535 338.22 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+405 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBTCUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 343.78 535 398.79 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+406 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EBTCUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 404.35 535 448.24 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+407 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EBTCUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 453.8 535 499.34 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+408 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/PATH)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 495 481.88 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+409 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/PATH)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 495 541.88 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+410 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/PATH)
+>> /Border [ 0 0 0 ] /Rect [ 60 483 101.11 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+411 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=PATH+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 483 147.78 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+412 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PATH/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 483 208.35 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+413 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PATH/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 483 259.45 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+414 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PATH/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 483 317.8 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+415 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/PATH/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 483 379.49 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+416 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 443 436.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+417 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 443 496.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+418 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/CCL)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 443 543.55 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+419 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=CCL+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 431 101.11 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+420 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 431 161.68 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+421 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 431 212.78 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+422 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 431 271.13 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+423 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/CCL/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 431 332.82 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+424 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 391 481.88 403 ] /Subtype /Link /Type /Annot
+>>
+endobj
+425 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 391 541.88 403 ] /Subtype /Link /Type /Annot
+>>
+endobj
+426 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/LUNR)
+>> /Border [ 0 0 0 ] /Rect [ 60 379 101.11 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+427 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=LUNR+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 379 147.78 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+428 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 379 208.35 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+429 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 379 259.45 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+430 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 379 317.8 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+431 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/LUNR/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 379 379.49 391 ] /Subtype /Link /Type /Annot
+>>
+endobj
+432 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/UEC)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 339 436.88 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+433 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/UEC)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 339 496.88 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+434 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/UEC)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 339 543.55 351 ] /Subtype /Link /Type /Annot
+>>
+endobj
+435 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=UEC+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 327 101.11 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+436 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UEC/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 327 161.68 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+437 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UEC/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 327 212.78 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+438 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UEC/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 327 271.13 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+439 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UEC/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 327 332.82 339 ] /Subtype /Link /Type /Annot
+>>
+endobj
+440 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/F)
+>> /Border [ 0 0 0 ] /Rect [ 405.33 287 443.29 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+441 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/F)
+>> /Border [ 0 0 0 ] /Rect [ 451.44 287 502.92 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+442 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/F)
+>> /Border [ 0 0 0 ] /Rect [ 511.44 287 549.22 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+443 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=F+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 275 101.11 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+444 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/F/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 275 161.68 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+445 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/F/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 275 212.78 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+446 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/F/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 275 271.13 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+447 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/F/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 275 332.82 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+448 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/SOL)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 235 373.88 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+449 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SOL-USD)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 235 433.88 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+450 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/solana)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 235 480.55 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+451 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SOL+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 235 527.22 247 ] /Subtype /Link /Type /Annot
+>>
+endobj
+452 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 223 115.01 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+453 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5ESOLUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 223 164.46 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+454 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5ESOLUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 170.02 223 215.56 235 ] /Subtype /Link /Type /Annot
+>>
+endobj
+455 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/RCAT)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 183 481.88 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+456 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/RCAT)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 183 541.88 195 ] /Subtype /Link /Type /Annot
+>>
+endobj
+457 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/RCAT)
+>> /Border [ 0 0 0 ] /Rect [ 60 171 101.11 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+458 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=RCAT+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 171 147.78 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+459 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RCAT/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 171 208.35 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+460 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RCAT/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 171 259.45 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+461 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RCAT/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 171 317.8 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+462 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/RCAT/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 171 379.49 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+463 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/HTZ)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 131 481.88 143 ] /Subtype /Link /Type /Annot
+>>
+endobj
+464 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HTZ)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 131 541.88 143 ] /Subtype /Link /Type /Annot
+>>
+endobj
+465 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/HTZ)
+>> /Border [ 0 0 0 ] /Rect [ 60 119 101.11 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+466 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HTZ+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 119 147.78 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+467 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HTZ/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 119 208.35 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+468 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HTZ/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 119 259.45 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+469 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HTZ/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 119 317.8 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+470 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HTZ/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 119 379.49 131 ] /Subtype /Link /Type /Annot
+>>
+endobj
+471 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/GME)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 79 436.88 91 ] /Subtype /Link /Type /Annot
+>>
+endobj
+472 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/GME)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 79 496.88 91 ] /Subtype /Link /Type /Annot
+>>
+endobj
+473 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/GME)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 79 543.55 91 ] /Subtype /Link /Type /Annot
+>>
+endobj
+474 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=GME+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 67 101.11 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+475 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 67 161.68 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+476 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 67 212.78 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+477 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 67 271.13 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+478 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/GME/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 67 332.82 79 ] /Subtype /Link /Type /Annot
+>>
+endobj
+479 0 obj
+<<
+/Annots [ 378 0 R 379 0 R 380 0 R 381 0 R 382 0 R 383 0 R 384 0 R 385 0 R 386 0 R 387 0 R 
+  388 0 R 389 0 R 390 0 R 391 0 R 392 0 R 393 0 R 394 0 R 395 0 R 396 0 R 397 0 R 
+  398 0 R 399 0 R 400 0 R 401 0 R 402 0 R 403 0 R 404 0 R 405 0 R 406 0 R 407 0 R 
+  408 0 R 409 0 R 410 0 R 411 0 R 412 0 R 413 0 R 414 0 R 415 0 R 416 0 R 417 0 R 
+  418 0 R 419 0 R 420 0 R 421 0 R 422 0 R 423 0 R 424 0 R 425 0 R 426 0 R 427 0 R 
+  428 0 R 429 0 R 430 0 R 431 0 R 432 0 R 433 0 R 434 0 R 435 0 R 436 0 R 437 0 R 
+  438 0 R 439 0 R 440 0 R 441 0 R 442 0 R 443 0 R 444 0 R 445 0 R 446 0 R 447 0 R 
+  448 0 R 449 0 R 450 0 R 451 0 R 452 0 R 453 0 R 454 0 R 455 0 R 456 0 R 457 0 R 
+  458 0 R 459 0 R 460 0 R 461 0 R 462 0 R 463 0 R 464 0 R 465 0 R 466 0 R 467 0 R 
+  468 0 R 469 0 R 470 0 R 471 0 R 472 0 R 473 0 R 474 0 R 475 0 R 476 0 R 477 0 R 
+  478 0 R ] /Contents 537 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+480 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 396.33 703 436.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+481 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 442.44 703 496.88 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+482 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/SIRI)
+>> /Border [ 0 0 0 ] /Rect [ 502.44 703 543.55 715 ] /Subtype /Link /Type /Annot
+>>
+endobj
+483 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SIRI+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 60 691 101.11 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+484 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 691 161.68 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+485 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 167.24 691 212.78 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+486 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 218.34 691 271.13 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+487 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SIRI/options)
+>> /Border [ 0 0 0 ] /Rect [ 276.69 691 332.82 703 ] /Subtype /Link /Type /Annot
+>>
+endobj
+488 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 333.33 651 373.88 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+489 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 379.44 651 433.88 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+490 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/UNG)
+>> /Border [ 0 0 0 ] /Rect [ 439.44 651 480.55 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+491 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=UNG+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 486.11 651 527.22 663 ] /Subtype /Link /Type /Annot
+>>
+endobj
+492 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 639 115.01 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+493 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 639 166.11 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+494 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 171.67 639 224.46 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+495 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/UNG/options)
+>> /Border [ 0 0 0 ] /Rect [ 230.02 639 286.15 651 ] /Subtype /Link /Type /Annot
+>>
+endobj
+496 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 441.33 599 481.88 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+497 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 487.44 599 541.88 611 ] /Subtype /Link /Type /Annot
+>>
+endobj
+498 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/HIMS)
+>> /Border [ 0 0 0 ] /Rect [ 60 587 101.11 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+499 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=HIMS+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 587 147.78 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+500 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 587 208.35 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+501 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 587 259.45 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+502 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 587 317.8 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+503 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/HIMS/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 587 379.49 599 ] /Subtype /Link /Type /Annot
+>>
+endobj
+504 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/stocks/SBET)
+>> /Border [ 0 0 0 ] /Rect [ 432.33 547 472.88 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+505 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/SBET)
+>> /Border [ 0 0 0 ] /Rect [ 478.44 547 532.88 559 ] /Subtype /Link /Type /Annot
+>>
+endobj
+506 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/symbol/SBET)
+>> /Border [ 0 0 0 ] /Rect [ 60 535 101.11 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+507 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=SBET+stock&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 106.67 535 147.78 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+508 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SBET/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 153.34 535 208.35 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+509 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SBET/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 213.91 535 259.45 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+510 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SBET/expected-move)
+>> /Border [ 0 0 0 ] /Rect [ 265.01 535 317.8 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+511 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/SBET/options)
+>> /Border [ 0 0 0 ] /Rect [ 323.36 535 379.49 547 ] /Subtype /Link /Type /Annot
+>>
+endobj
+512 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/XRP)
+>> /Border [ 0 0 0 ] /Rect [ 252.33 495 292.88 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+513 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/XRP-USD)
+>> /Border [ 0 0 0 ] /Rect [ 298.44 495 352.88 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+514 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/ripple)
+>> /Border [ 0 0 0 ] /Rect [ 358.44 495 399.55 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+515 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=XRP+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 405.11 495 446.22 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+516 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EXRPUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 451.78 495 506.79 507 ] /Subtype /Link /Type /Annot
+>>
+endobj
+517 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EXRPUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 60 483 103.89 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+518 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EXRPUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 109.45 483 154.99 495 ] /Subtype /Link /Type /Annot
+>>
+endobj
+519 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/crypto/ETH)
+>> /Border [ 0 0 0 ] /Rect [ 306.33 443 346.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+520 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/quote/ETH-USD)
+>> /Border [ 0 0 0 ] /Rect [ 352.44 443 406.88 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+521 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://stocktwits.com/coins/ethereum)
+>> /Border [ 0 0 0 ] /Rect [ 412.44 443 453.55 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+522 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=ETH+coin&tbm=nws&tbs=sbd:1)
+>> /Border [ 0 0 0 ] /Rect [ 459.11 443 500.22 455 ] /Subtype /Link /Type /Annot
+>>
+endobj
+523 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EETHUSD/opinion)
+>> /Border [ 0 0 0 ] /Rect [ 60 431 115.01 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+524 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/crypto/quotes/%5EETHUSD/cheat-sheet)
+>> /Border [ 0 0 0 ] /Rect [ 120.57 431 164.46 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+525 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.barchart.com/stocks/quotes/%5EETHUSD/technical-chart?plot=BAR&volume=0&data=DO&density=M&pricesOn=1&asPctChange=0&logscale=0&indicators=KELT\(1.5\);BBANDS\(60,2\);BBANDS\(10,2\);PTP\(120\);BOLLW\(10,4\);AROONOSC\(13\);CHKMF\(6\);TRIX\(17\);PVT;NVI\(65\);PVI\(65\);PERF&grid=1&height=210&studyheight=60)
+>> /Border [ 0 0 0 ] /Rect [ 170.02 431 215.56 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+526 0 obj
+<<
+/Annots [ 480 0 R 481 0 R 482 0 R 483 0 R 484 0 R 485 0 R 486 0 R 487 0 R 488 0 R 489 0 R 
+  490 0 R 491 0 R 492 0 R 493 0 R 494 0 R 495 0 R 496 0 R 497 0 R 498 0 R 499 0 R 
+  500 0 R 501 0 R 502 0 R 503 0 R 504 0 R 505 0 R 506 0 R 507 0 R 508 0 R 509 0 R 
+  510 0 R 511 0 R 512 0 R 513 0 R 514 0 R 515 0 R 516 0 R 517 0 R 518 0 R 519 0 R 
+  520 0 R 521 0 R 522 0 R 523 0 R 524 0 R 525 0 R ] /Contents 538 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+527 0 obj
+<<
+/Contents 539 0 R /MediaBox [ 0 0 612 792 ] /Parent 530 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+528 0 obj
+<<
+/PageMode /UseNone /Pages 530 0 R /Type /Catalog
+>>
+endobj
+529 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261213221233-07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213221233-07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+530 0 obj
+<<
+/Count 9 /Kids [ 6 0 R 8 0 R 81 0 R 180 0 R 273 0 R 377 0 R 479 0 R 526 0 R 527 0 R ] /Type /Pages
+>>
+endobj
+531 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2364
+>>
+stream
+Gb!<R>uM\$'Sc)P'tVL\_A$!2qH@lOYQ5R#2>/@k;Kk0YES=qWTsg.31JE7EO0i)si8&M/AgRb=6!<9Vp=\'$?@>p2J_r6^S1PR>.+jSNP"B'#)^[GoX;J0JZ1I.=9Jrq[:0O`Xa1)i3>KJjTdft:P.pSt)o(O.eOkcHGcaLX\!hM-<f7pUq53n/'HNcLTLY[F,c\I^42LR^`E-:^91V7)Oq/!ci4^TtDIUF;6i\;nUZ"9]:l'!KrGfP]td'Rll^=taNWHl;%J+q^(-d)^nl9]&u;#ffirb7uf]k5/>lX$joiaTm(8sn]T)c-=sGkpXbg\'a\f/B)Nba#@`DdW>jr)#0n1qp2'b;jpU]-H<Vb(`@E+uTS4G[h\n1PYAqQQjR&dIA,5=#(Z,@/CB),Gn01\6:O=pF`W$T!N[2%$EeZ:6ek\58mu0KTC==go9e^mf+=M,?r(bW\/-#0+JAVC_DecF@b1I,&XHGJ%YBco*1XY;kSDbI\(5)J&J^qe&5j4q*8Us8V(K_ha*\D*\jE^U4FYce.5*;3np=GpCg[,Eo2skr>GXRo:S(u%J'-;9U4/hl*5(C,%X9#<*rreb"V?f;dnB1:*NW#hXYX/<#UuM4;=YhFbLV.AVFYNm=[c.pp0)^5'Tk0N-^%ni$r$3fal\]d0Hl_f*_>F9U4-Mk=`sBKr<k-P@sjWJL5P6(<,S,ohW^n!)pklAq^TDIda4Tr`b%Mb][o;o+a?5^RWVVXk'Rup%i^Cs0Wh\XSHcpns@X:2.%U#d;jB;`n["iY?1L7]jQbj7pd$%=Irr0Fu4W!`SU)%rp4%6]Ep=af<=:/@g![5N3\p:QB&#tf^pWLQg0/%(#3GofT!UQP)E+CAB*`sS$Em&&?]:*_\@cMqf-`lQ$S'\V5_a*?BIePLVMsL!E+-%]*@O+=<MaS-1%&X=i0SX4sOHjrOj-D9Ejj9/pGZQ'Ha(8oWe+aRCkrYOMGX=EQ881[EG#mFeEX9;O<OTp#A=SW@KRT>t-+)Ti+HfJWJ=R^:pEr&\?P(Tqc3tLSIN!+g6=?;$C\TD<A3&m8=+q7sbIT\`;[+U">m:e)W>CU[\U31:ls26O*NuhB*qhn$m(T)HChsmn8S*fWup*WH3h;H=c>]G<j/^:@^MLNHMnUCQLI(]I)4@5m+tJ?u[^E?rTMaKGADf)9%Y`B-Bn$7e"O\AJHLCk/WskBTh@Tc/qCVWp+]0>$Ec?MbuZ-o&.&rQFoNS-Fpe;=KAeIV7>0<29$4e)l:WC9g0O"P;e6n7a5SSAi?npb*/:k7(s^Z9[Gn1ZN3@3->M<dib44]VG*&j'5iD\G6(.)EE,"pL@:(G(M$hO2X"Ms*DC2+.,K[*_+u4i[_<E&c2G'+9I+"#9-Je'bCo)n'pPUPU-7a`K)Qp/l$/c#R8Btb-6=jT1-sM*O,[;kdj:X6):^nmoRcsQ.,i2)Q)OQ8&2aWHb5H`\4Ei[Oi[g+c9A\*"0KV>]'P5>>14pqBG.]GAhS@-Ki#[/<R(P-f/cVp$%Jj/Q3-h$7B/RWHYZ^Y2YumkFFjKUbcg3&SB9:jc(GADDBp*t'4>l<LQ1JNXrnGoq)X*=h:PSdmnMH8HTk1pUe9iWC.W%\5b&u3^lu\#mC9p?fPj9=M`QN;/CYNbnPr+c9FWHV(cJ8dJ7pPqCc=hD](mh:(bn31/::4,iiQl8+,rX3\%qr'V4IoL+mSPW41I)oT]'I:<V=!2S9K0&GKS47LPBW#qq6NXV#n_rnVHJ;"XQh<;TiO`kEN-Dl%L-UX@k0&H=Pp?0"*Bels4?[u_r^(Ip%s6FGls9V[s8(U:@\4!+m>O]hi2\`6I2+,\#o=T%b3?CD@Bt%$fik`HI_o/0E_Hgko6XO:nT8%NkeZJK^Z:),<m-$>9IM#kU2DiFddH;:lbOu@^a6_3nj@?eJf-'mMPSOVks0^WB3dHI'D#4XiP-[B%q+T3\$c#.0oL*`29A.Dg8o6]0al&p0C<D$!qTr(Y(P[2eK=33O(LG]!F$;P5+*)54%D44@l'OGl;6G&RbduTNM>WAO"pMI%91"\cY`B8:8LP1H:EQ4aLEjppbgN;S9rAk%qA\KBq36rc9tCDo.B5F>bdHnj.eE>g)3>n?pZ@9uD>rpMn!Wj<a>e9+hX>ac?sAV@gX3>3FEpRlK\ja!5H+;A%23'$)L#HruVaZ6e$(oP-1iGT/$tp3n_hHZ$fdprLEfpbW%B_sf6mcRODT/#P@IT;<tgi*%sZX>*<s\s%sgM6ZC<iapWMkHY9'Y,u#<27LCSGS>6([!+&]70.b5gPOR6\"oG(fR[tj/es^IfSP+C^^:G$]D6G"m_\+SC.XOsZO7`Ngi/fai!l-("*dUZT)dXA)mu6tmJ~>endstream
+endobj
+532 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2474
+>>
+stream
+Gb!$J=`Y6H&BE],.HZahV9/AblShDV#<i^)9V=]n@`;/8@7Y2Nn=\dIVgE%Le2ek?<+m4B_sV9IrcR\ENu<LFp^?>3F!JV>/\XFL!EuS^#dDa7or2&pp\rftEhp#c5_TH@D,SitgUDOuBr;P<=Y[bEgM??AnX`AA_7fMU<B@8=3N9hb3@"LbG<k?Fei.gT.fe!(J55TI[5`ZA=?RG'++[DM8o2I^X[E'&s5IY^=_tME"c)sG(OWMi>MMh<J?.;ZiQclM=tB41a1JI@33eagHmdL[M=kAi_WU\e(\JIa^[9-NkXQ%g=,2-#47T;)E0E!6i17AKgJlk%H<X?q8D`$Hht-!J>OKXH9%&%`$+O!Trt'YR*FFF`>L//=%5OH4U5'e9kNTM#hH&'pm)#q;^5d$gqoTWJ5"'/l]a`+a6<4FC&)YG<Mdcooq=-P>68JUE!QdF&>VUhoTSa1P@frXn#%28"W&P(/bLMcCLFB4J3-='Q5(*?-.;:^EHVEHsh`$EGGLRN`_K1!OS/kr#EV@c0*@nh+AZ(gkf&J?5GC76eK;%KK]im&0#TggB)o7[LC>&,jXC;=9AN#/)\3HR-.kTYglRd(;S\ru=-TfoY*SCJXihf:kX;d9B#gD*H_C0YG1O+<GDo!+O0n5fi='9X>)Fk=b78LaBe&Y9@,Np`/e0"X9'-N'h&dMc"6$#TK"D-V\$'aQ0qoedl3PU$qq.&"X>.RO7+MVQ&!PCVI\W3^odI@K+#MsBaA0)KIM;u_W:jK];BpH`2m"AY8Q'UP?5=@F!BCcNrNgI8(jajG3_+1hiSZ#V;WI)ZOCSm$?1Ep_<1_47oO1>Q0KBlR[$HH?8bmnsi-3S8_K#b`h!Vi"ZB?AW1Hq<:sQrPH5b_KcrJ<I5fH)5A^;`/>.Mi;)l7_:W@SgATI3_RBb#HiQp:"_XRj'Tk>e@11>s6uQ3Sm#1pn9r2Y/om",g9ZVie*2cic;dt%59/PGq^rnSbnQ.:jfWC@CMIIgkq,-j?oZqbVknC2UjH50Ef?\AJh$.#@_<,gh-6id#s-O-c7@\>6Mk/kN<L<Q9<"I*nZTD3?]A,1g)ZD=UXT?]6KrQGo]o_$p>P')m@?63E-o:oq<hRjJ%g5Q]g'B/rU?\`V-?IRIG1JrK;P4Nad2gDH?XR]O1&9LhS$Zo@m0_frXN<'DoBm2b:bdZ38WS$F$Nb=Mt7b[4M?0(c`;uaT,tWloM*LR&5S@.90&/J@SZ_Bs+,FTPIeA5KMK(TP3-M[;_1s<#UZbdD35bHH6r&T3,K[e'oHs2?to0XI%qJ'fn,)d,n#!3a;^>bis<PtQ`6%<LUO.t`-9oCPl#..iQj7dJ!YuHBc6cg;/:;%lD4Tg!8Ap&K\U_RfQm\gq6ocEYaiEgS1_.clV[MOl@'5aHKGPFp;Q&R;A6""@i=l>/>fR^YKicee<PtV"':K!JEs^l3WS!l;$0b/`7oFih,/Lc4^6\g"uc=`S?@o$];?HI@U?H+*c"W^\Xk)`cbnPNJc//!S<AqK^6uA8Q4<K(e!I6nF>nkZe^/GR*$jb@E#3igh=-u*17lJGeGSYe=#8OM@j<L<.^55([(e&"@Yph^U$W/0@-li1Ef?aA`A?eK<AKJY(_ITUJMWCkk@%A<^#SBAn8=U2j4NS=r+pg:V::4imk/_CgW^\drfXe$U?]G)OV2f_f]+iIMY---llronX+?1!f9LF/b.3`/!iLkrPbagZW2eMFq!)fmNIY!kpK_$H>s.i^ck7dEKUl@f@YqYUS"&`$:GM]n[O+M*dUu_Q/b<k/T(^d[b=XtMBu4KE>T8:54;p-%:G:$q.9Em<R(G8*p);hq^GN[$YBH3d9nMOK5BTe=QsX/nM7Js"p6Z@;)q+`0ge24%f?pD62reHhg5RaoqOcg2jZ01#=Q5\kmFYEZa@]d$ZcBZ#'&)uJ((b`1U1.7XQb5:a;&hGiOr)kkEk+NoQtDb^dF+:ZZ2=1sb0M*cgdN/G99s1rS@SD<n^,TeI#4Rp<b<_#!>63p=O;WF18W15SGMF^qSZ#e<%$m9Jh8jYX,3<p^En:5J[(Cha&-=^9Btg]?huFQT/P7NZ#N"X''#HrZm.;3nP3McdVM&Fa[luB50r-tAK;\STha4J*ffHq8P;qV2U`i=WCa#:dr$8#olEqM56iG!YC33TR@8<tkrQkoWsbLp8NNIWEa9D=2uQKt,;#l&:_-uI0j`!C?/SB2Z()q"3MNaXD+S8!\dfbUg?$fr3XZ!_\$__'h(k95bGR0[3Lo8M3Xku#M]DIM&lY&rU[<544S*FjBKf@j7n(pOLn"Bqhn&ghW_=K,H<u>QncErZb2@'"bDUL%GqgNQF^cCq0+Z<::H_fn`-?SB'QB<0KA;Fm_^*7o&k?[RD!PNb9cQ%[<qXP34FK7P]hF@>I:fYZM.>"eOeF4cW5Ur*<^-&>nQZ9!Dtt@CK8lRm2uSsnoV(BTG`hY(>:d-\o-%T3:Y-)s*<~>endstream
+endobj
+533 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1356
+>>
+stream
+Gb!l^lYkKJ&AZ'P=3QFh7o"<8n$SohV=5u,!?AUDX3cb1TfqfFoROBMj?NWUG;3K`TVJ<n%umD&n(P*(o:*cQ",[n9s+_8<EXZT'#)kqI!LP,Fig3K"$i^pnl:k!hi:Lu?@t[\pBa063,8K'hVC%N]s&_NPknaAu&;1Tj:c&Cu>1#<_Jdp*U$@go!Z1@'co'(0WI6O8#Z@M4JI.n*(T9eNjF914FE4.`[pb.GQKja3seEhCl1>:uKHL:W$<Ys9(GYQQ+a;N+%-H4j)l0[CJ,Z#Kj8!BFi*1/.JRU"kiUZ_DUk>eP!c=N!BbN;=fb#K<"W)^Ye]^[m7hO/P5rXk#(_r^[:#jUH^j_0)QDXFdA9%eHsqco'0%*QqHTdN[/bt#[f@L;7#kRNoR"Uq9;B<sU_7lZr40Anc:V"j$8?5'0fAKheC6j!UTL&ug;p!qn3GJTd2gPse_;g[n3M5hRG.37gF3bR2b(Vl8V4'+6GJOh(3b(3BKJ&W)a(DF=T"#VPoF[#f/Cu=)%Y/f!EctC@sYCF1*J9)ERNoC`9(V(Zq;b@cW)P)Q@UjqZ9Ua-3+4X<"pU;sAaX%qqJ@5r"4UI'YXGPYQi8FM.VZZXZqeGNguM^\:Npp(e3Z@gJT<p_X_>O,;'DKhPOB"O=V\K"Qe(Yq&4=F8d/?FA\O(./*WIc%d2O72ft;Tp+G,LkKsMo/DcSk>#4I6JK#X5f%l;-]b5/J@<18Ar=bQ3;d^!(+c\E^[j&lBEta&efOIOW`WqafKX,YXoEh.N,59!G%pd$8bsZ1d&>[9t/`-*#@M;K_\#5Q&R;9PaLs<:DB3tdf4nD2.'gL'l<j8bkEM<4tgP/'P`gTFN)+/8F#lUh-'3Ec,&;/4sl-Hdpd1C+XBIOaXT1;rY;?&(PqdU+b/rE.nncc'9J@4QeXlFLIAh<GYF_lX6XTZ>\n(i%msoIGIM;UH];#Kg!rNF/X6Rj#KD^GPoJ[TX:NT9(Bh.U&\RO3o7\+cP.Q6DX4k?oD.#bd05e4u6cbG;q!&FYW7?ZY@lJ).gXU,mr30X-$$qS7/`%/OHUEo7H5M?,dr:e.[GDk[CVSY_@D/*!*&&olCi_:-''`KCUa4*(35/(62ja!tWQ0$fiB^_Y:d!IVV&WQ!Q]%@/Cc:*<`U7B7UEU.E06U2Afh"SD-UEORm>\r0HJk#jYPj+=qN5IDVUcf4!4XMfb'V3s'c?ATW*HbZ^\N(YPQHV/->$9"N$7.UL5!aeY]q3.0",&3iu@GJ2.9/6hKkLDEb\)-g-ZX1&c5@:O&OBU.fI\8oO6#DIQ6aLn@I),n&ZK9D>)[)"Q0S47V$RqT>8ANht8)X8FWPuk2D=,;"tjICl@r~>endstream
+endobj
+534 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1207
+>>
+stream
+Gb"/gCJW\='SaBo/'`oM.T;N+D?in"8nao%BhK*D'1HSE(U9s4!?,>9j*0Kf84ldYfV$]j#\]1aSGMc&cKe:LGZ"A8F9\re_5eU\arpN^<-SJ=!Hb*E+)<_!W<anZ@:sDohR&Z#;2Ah-j8eB$5\2^+`tZuhJg[A`#m66apQo6\*QN+U*5-Kf2a7*F;l[78q$o,ufYA@`E6];tD=,H\JJZ77g]9!96X/jfI=p`0ZtGh%f<H,<`$6kt?!MhBrGZlg#A<5?nCi&$^I\C;!IUF9po;ARJ.7MOl732_f*oP!:D7FNZb[ZY_^=fsBXF%RG1,pJpMR0!ljSMa[5i?(K74MHNCAf\m]_$L<kE7@N5kg)Il*[2G(Z@2,cWbG&'+,+khY%3E.SA9LF;?REW.q.[>.hK(M>V<33VM!FD-8ap]bFYlQHU=5qm7clgjDcp#sl&.uT?jA.ime!ZCTNB"kub#gHk3OChZkf,a4sO]gC2)[E1!Q,3L#1=9Rt.Zqso+2YFArst6WL,:C-9b]t%nfbSI'(\kJ2_:qk<E)OA@`ib:_FIa4[!AGmH"),tHqRA\]@)(U@(0[<</Qj,,uWnM7bbO\#<Eq[0.tOGcH]?bdXi*soZ:bV9!RA[j5/_J;URB:V)$;PoQ_'^\r3.EHO;&;Zfc`T1P43[SDj]Bq`2Gi,,L.?d[u2ab[a1+JN6W74#4,fjfRI2FAS-L?.T*'@P(bdZcM;R1<m9lJsS4n?X7b@4a(0iSZ_"_IoF:;f%&5=&N=V0Pjom[Dj<r[S<R_Vb'#EPh\d/'dljB<Ng_TZKH?2W#ig,qbWh#GX6,"Z(S*jq.SK!,K?Y)!hYq-:9Wjh;AKo2N3U:6j7ZKU-L](GnO_"ltT<(U)330S]J%MCr<qRe[(JA>]`KF>mVq5-?W[u"j;/AoYF&ZD'D6Q6p<%=cHnYO4H6]o")(-0g@X_("8.tEH*q3siAL2^B)+`K16$DXA81iW3,XjY$/ZSX3p*&>0H>o,WL96-cq&boI#Mb5:[/0Q6$4\ob1]ggq745Fe]!80[G<%d2[ROM@8"M6tP8N@Ik:=P)RWE_%'06&\Nf!cOb^KN+Wa:\]/Vb9kGPU&0!,);A%X]YKn"Ys1b:/N7ea6QdZWOEsKH(J.qpUq>fUhFMfSDShu2'_B_=N,ACK+a'AKq!SN_9ok@)H!@*OBH-LFf4EQ3@ABR#]%0TXlU0M~>endstream
+endobj
+535 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1210
+>>
+stream
+Gb"/gD/[lc'SaBs=.BdDALIk6GDslnD-^?Q>?fgsQmeDJf77b5)sg4H4NDW.->e?8+j_9IX]DWCigcO^\'H'n+S_i%oDJ_u08510$C!jQ$)iX`U^,7>45W+V5>i*?bT;^kGVguW^f)$:_uh!2!@;oFQkF-JKpZX&Kn3>>R3W3,T-;iK),H!^iHV^3knaUlnEjQ3IBkq/l^b^jPNZu`Z<-M6!E)%0G2g9NED?;F#5fIu[@idWRY%EeW&[]=U?4XA+ZSR%@NmLBj+>Q3GeJ;`g(0lA3W45DHM/$7<,6sU'f+_:#Y2:P)9d^Y-J]7$&\R;2Lb)@He)EPBPaV!u;-M!#54m0f+5aiH\:gX+ZT%C+hp"=Ar!.I<p[@d\qV%Q"NLl*Lqt5%O8,_C[GLS4M=9^X@d\C53WujK\7_PS)^42*#W\'=C="CTnZe]=$qodGaQfASu/kU)W!M#$YGEj-NaCPW'37SB(cU!g4>t:/mmtQFW8o+S:F!4aRFUn^#m(Q\qT:\,/dK.cV+Q<A-@L61O8R7Gob;?\]W$=\:\^OS@1?<J(A:d^]WlSFL+I`kh@?\,^3`/77ah"u-6#e&/B$lHYFLP:V68b'5LFOK&j$YC"l.+A?B#El[f<JAQETW/rNL<(+ggVaB-2*eD6JhpV2%hHchZ/CA)ttL$0hEUuH%=\A%D(qIPI4:Xbsj:kEhcrYdatdXa*^6kpri&h)jf<h%`s[FPR).D\s7Dl%1Z\b(Y,VJ`#:1^.12N:Q%DI\9eE5cYBXgd`Q:$(6P5lF$74SqJk?Qc)s\WKnR7-<V^qt=A=Ab+@'EJ_nWDF+!<6;)s&3<!DIYZ[JQZ,MqRs<"Y9k47ap0V/<gf&h_F(AtmmOS"LpT7'9h'CX<fHBK\.[>Md@_'aX8>1dY'crF8S?1J8:1e`n^jR:L35j6()?6!_AYfl=JD5n@Y49ql--E513DXDYd^ki.R_<tNC?\IE?&2bd=q_b%AFQ)8o,5PhJC88h[-G.a"_M(*O]&Ee'h'nljI[f>!!aHcJ4fq&;FWj%;$%oP1>@W%N3_^dW/>nI]cH\DWcjL4a4Meb"iXMq]9"F#Z\KFo&I$OH1ALn2;AGF^<'lBG\]U5`\iP5N`b50+:RG6:Q8_&k!?_.ct88qWLH-+i.WQ?A3c])/_u)fc_S5E9M4G/U#0r7'>L.e6I8;if^0e5.k=S9io`=Pc7cDTmH"~>endstream
+endobj
+536 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1132
+>>
+stream
+Gb"/g>u)A)'Sc)T($@msCtS-&c`CiLLk$<kTWD-<``0&LD9ru6^"FLbZa1b?_QJ"p/L6TUfO^EfB$QV7]P!m&n=oXTC')cOiI.0sA`2GG's7PO$S?kqk8K>,.KZ%Um#5f6S#-jDi(r^T/l'66b&@]S#u8#8=%M9^"tidJdP1V([J&GKld_@!#<3d^T#55_ZjE5[J&fqF.']NrTq8":Em8Pc\=,ruQlUTeqpl7J:;>\FT'Of!g8WQXlYZB>>5@<Siudac_gLLIdq]uM[5BT5K>$,J^Gjd2lu]ZHrOC83r-(tQSID#arQfOLL/[k,_selHGb0#t=<?CcMl2`<+J+N-#?2>^'ZP2n$fLAjhlfCo0`DM+WjR6P!<Hld_ATh5iUa!;V(2dn==:7JFjMTlHm@Ik6jpq`6aUVe+AXCf5+m"gcU&=)^&T9"WW7ptbQopTjGZoNd&b.Yjn/!/p0rE=jhtV'`,ak[,nVMBAfD8+Ymm(6BfT$W>VZiT6aW]_kk=N]_55>$=`(hh3%7u6E"T$HE/hkhZ?VBH-&Jq76"Pngd&aP&.M++p>.Vci+@\m*@Q"E60q/hn5XZ#s<.hOUcH`bl`^BlgX#(Y'Ia[.=U?6].8>nOL:@MWF=0bG-=1EWqJer\Lk7tN2W3`6&R8JU86ENh;92^\kEU"Z8T[^tp1J^a!TO:8*V,6GtY7=/-RNk:5YWpcYPA)i]#tN9RgmK6Rd@IV[@+d0BUb[Xn.P>BOQb6Rl]A8\"3]*bpRtq"9ot?((/8UH4VO*[C?l9WRJbDDrP38am<tsku]--9:>gT/2a`;>*%=bl1d"E:GbY22J8sGWQQ*EViR7Zeo,pHQ9)e>h'%=2GV1<=;1@O'=b24UFM=E+7c\4\uH'mQCe;We[t.2?NKWA"e$1\J0:S<tq<K[Yr;m'Ksq'C_UU_2=8cV*#1F\7Hh&dp<N?/L7f0rK=H3TDPRRersRO60/8Rs.pWZ3rpVbW31*Jk&Er7^id3rR8;qjegrtjBp=bj8S(e,A62qe!rIJnes'15.X2YZ%%o<7-&(C<;/a1E-p"6iKFuD-b/C<S'iaj0Q/J[#8lqr=3"dF0#[(,&2"u@/8N&-H<La@qk!,md1DMYYDe3<22-B_XgK+dZ~>endstream
+endobj
+537 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1114
+>>
+stream
+Gb"/g>u03/'Sc)P($>Xo1,Zo*:=(hsPa#3!D+DhfCCqI=-8klC6ZA52^Cr[<9h6*5+%(WLC5_+3XrlN\VklZJT_A3N'O]2$8r!IZ@#fdF?\%B.A/9VId'T\pTL+@'Yml'/C]Hr@SD#Lj3!KU;P;.G[_LMp]L!W5Bi"LqVE:F#K;`nHn[:+AU=MHgU^)S17rIHEJ>$h5\(d_?DJQIE]qe:ZqT8]5C8:2SMb@#dNGm=eTA$)'T<!C`^lkWD^=G"io`V78gIkG0mjD5@(bBV09YgQrFM4GA-1fP0%VjS5Y/"BfT0KZCnmG$:a]#3L<Hf&qs2g2l0DpTE0UO;[c1HR`U:)gOMD0U\HB:SG%[Qbc)#//ugd-S0PXY#`TN4t7`c/Ij&c#<Z8f8o[^T6mp!+f%nYj?X+B31s`JI,&Dm$WB%&,h[$.RT3gS?S*QAZ:[_1nX3,^0\:H/9tIs3Lbi:"DgT-'%ZW#3D&'Q,-]oAgN3\]laXnH0`@>,]/iU%j,-D1M?R7ZP9&[*#ap2D"d+f">g/nGegDb@3aP=W*DHqeC#Skl^kYa`_VX<$C%PH&QcR]oF_._";8QEVr.%bl\<aCB`&daG3Ja>sB:J,oM8a,dR`FCJu:>2$nS?`_XYP7H`0=mJ\cPaW5V^I(h#!M^+L#A1?7,f>$-#qEih.!`26(ZXq@L6WmOcd2;-t=iHFtQB@>f@g#_)u"_bbk&04ASp$"g=[@//6`=c7O$rG.Ttsh>YOL<?ZZF.u>f%(T9?7+sj-=3F)^S'fuX2l8XQI<%"c^4kR>7b3`N8,%>p0'TFt?:m/R^llP)0[>*H@-^0K43$'jI#bSWY%,?#*@>cmRMfOQ3auhSN?jg8SW%["<ECPcgFmS-1PWDP&N)$M_a^Vek;<l>hOiS:>[?PIiLLCN_<bLb`d;f<c!g'ZJb(7,p<%5,pGh=[Uq>AP"Uf$EibU4I88XToLMR#HGq6F]uNV&ot572u6(Q3I[jK(NC3gGU4RoM?ZbWuLJ#T/jGcM)uAn^;V,b3GpY$5Ct>[B=;ZQL@@uE`^'d^Kb>7?bD66S_/$)O%<@3L0Cloc%U"E1Fh4VnfGWgCm1%[2R]$PQ\`TG&p7=O$dJP_)u~>endstream
+endobj
+538 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1539
+>>
+stream
+Gb"/eD/\-!&:hOY=3QFhV'kWrqOQhr;I6"^QN.iW-;g]c@gq%B]l`Xp6fQ/Dll'-!!gi+km<prsM=Ks!cHJI.ZV,l-6e22j"uu>8TL",Ii"(BB\cr'neG[(aHZZ7O&9)@o.\dE[BsE1S_2m-jF'QTcC<JJVdj&JL!8TDIULo'Po!]H%V2#T:G+4iC.NJ*bkK+`;*hc)0f:%\-!@AfGddh;W]o#C(]2ODB<2W4Y*Va!Wrrjm\ZZ*R*LgA_]LMEuoPC7+`&VWN>_%fU,6gl$*W<ie=""7#q;*o%.7K6W1[VDJI`:c;\q/r`[/!nsm]7$.JY3,=+2d3!03bk58bMo\e?T%fM;HW_f6#5#S\n0FP]6:+*C:7>B`7i>ddA:1ceuq0h7JkOIA%7&Mo=K5BkNA*j`:O9uAQ4ug&lbH2g07B*i:^[H6PUL[[Z8EY+ehp`&eWMcZO4.SE8:D$2e'g,Lck5kU;`0>ZkSi$'Rp$`68fV"o*Nqeid0pDW9Kad`H9\DkZ6YAY[Q*($rR8O<hOD1F&F82A`Ug`V!PKuZ5/IQ`T.S!MNSFIIa*LkPJ;SD2lj"KlgO*:Pj5P+npGTrV66Sn9/4nPiEA-FDhQ/RIl"]W+1,'+7VZ`"b_9OM3I?)lr#]/EcLSWMi&%/I88P_k+I8Y/Ol5X"AOlXM4^B(=$D(,[OEoZmN_[GTo!:Fb9Yssn8u0kW`gZeHX`4`DK(=cL4fd35*U%[q0Xope,Rmg=Ru%uf&ZudEheF7ur`N!l+bDC0AapZPUYH6"bPHY+`'bq`,1#V.s7,.8T/*/+,4S'9es6bA[qns[d\*XbI[(J>1/eK5?GBnuTU!Mko8Xm/73KTI"t)MNY`/)tKch8KVrfiF)",$N_'ho"&PONm(dqLP@[9D2AG6]*7jWp5$m-&U*/7^G92IKtMfg)H!b88!$J<;>I\kDM6TBO^ZXa1>7Y6)d&PTaVL4$itn=ar(Gn^^<:\2XpSn'TpE=Xhg#@\CO"K$d)(bS0a&_`0iM-Ls;c;C%L;3F5&1UCaOh]3dr?7S52&:>b]%"^L0g]qYSY$UTCRR:T%B95<97d-;:=bO8A(a_?b,?F_s"^WnsY2LiZ?3lIt=MZ/'rM4H^^FC^q4>Vtn\iS$]C]K(5G/eB,/\WKJlqQ6oDYb0)kXRQFC`MDjXRK2_6Pgb1G4t[GjZ+s"1K?II:3\5h-;#,U4i6D]*hu>lVD?'do-/4S6ueEp@:AR^"N+WJd-!NTLo41qQ_E?B=tF1B3"g..R)j-`5aUf53lJ-9qP#O@$@A8F/7<ZJ-?7RU=&I78&B`rS<joEk.R]>b=]Jl"FMcC@J"@II_MLbXCmgj@1U'sT)'Tm,'<$W7d=H=2ID7ZZ;h0o`iU<OLWl)@skWn()(dnF"ag)BOKT!\u'@=dQJr[+*1judoA:Mp.n\#7s3JWt2['(!&_r*%[pCY[n!]G^bK,R#:e](MIJ9he*3FuY0Zhl.RUQ'u`3GlP_8=+`742T8SWFrpn7'\PaSpHFF1s1^4=<iL?UAB$M0($R5?NCrP_#~>endstream
+endobj
+539 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 79
+>>
+stream
+GapQh0E=F,0U\H3T\pNYT^QKk?tc>IP,;W#U1^23ihPEM_H"Zg#ZYSNTO;YR#ZT"_aJHZU!1=B,Er~>endstream
+endobj
+xref
+0 540
+0000000000 65535 f 
+0000000061 00000 n 
+0000000143 00000 n 
+0000000250 00000 n 
+0000000362 00000 n 
+0000000472 00000 n 
+0000000577 00000 n 
+0000000774 00000 n 
+0000000851 00000 n 
+0000001048 00000 n 
+0000001224 00000 n 
+0000001396 00000 n 
+0000001672 00000 n 
+0000001858 00000 n 
+0000002305 00000 n 
+0000002501 00000 n 
+0000002691 00000 n 
+0000002868 00000 n 
+0000003040 00000 n 
+0000003315 00000 n 
+0000003505 00000 n 
+0000003952 00000 n 
+0000004148 00000 n 
+0000004338 00000 n 
+0000004515 00000 n 
+0000004687 00000 n 
+0000004963 00000 n 
+0000005149 00000 n 
+0000005596 00000 n 
+0000005792 00000 n 
+0000005982 00000 n 
+0000006159 00000 n 
+0000006331 00000 n 
+0000006607 00000 n 
+0000006797 00000 n 
+0000007244 00000 n 
+0000007440 00000 n 
+0000007626 00000 n 
+0000007710 00000 n 
+0000007885 00000 n 
+0000008067 00000 n 
+0000008247 00000 n 
+0000008448 00000 n 
+0000008643 00000 n 
+0000008846 00000 n 
+0000009302 00000 n 
+0000009477 00000 n 
+0000009659 00000 n 
+0000009837 00000 n 
+0000010034 00000 n 
+0000010233 00000 n 
+0000010436 00000 n 
+0000010892 00000 n 
+0000011067 00000 n 
+0000011245 00000 n 
+0000011421 00000 n 
+0000011622 00000 n 
+0000011821 00000 n 
+0000012023 00000 n 
+0000012478 00000 n 
+0000012653 00000 n 
+0000012831 00000 n 
+0000013011 00000 n 
+0000013212 00000 n 
+0000013411 00000 n 
+0000013613 00000 n 
+0000014068 00000 n 
+0000014244 00000 n 
+0000014432 00000 n 
+0000014611 00000 n 
+0000014813 00000 n 
+0000015013 00000 n 
+0000015216 00000 n 
+0000015672 00000 n 
+0000015846 00000 n 
+0000016023 00000 n 
+0000016198 00000 n 
+0000016395 00000 n 
+0000016587 00000 n 
+0000017036 00000 n 
+0000017234 00000 n 
+0000017426 00000 n 
+0000018153 00000 n 
+0000018324 00000 n 
+0000018498 00000 n 
+0000018670 00000 n 
+0000018864 00000 n 
+0000019053 00000 n 
+0000019499 00000 n 
+0000019694 00000 n 
+0000019883 00000 n 
+0000020054 00000 n 
+0000020228 00000 n 
+0000020400 00000 n 
+0000020598 00000 n 
+0000020787 00000 n 
+0000021229 00000 n 
+0000021423 00000 n 
+0000021612 00000 n 
+0000021784 00000 n 
+0000021959 00000 n 
+0000022133 00000 n 
+0000022333 00000 n 
+0000022520 00000 n 
+0000022968 00000 n 
+0000023165 00000 n 
+0000023356 00000 n 
+0000023528 00000 n 
+0000023703 00000 n 
+0000023876 00000 n 
+0000024071 00000 n 
+0000024261 00000 n 
+0000024708 00000 n 
+0000024904 00000 n 
+0000025094 00000 n 
+0000025264 00000 n 
+0000025437 00000 n 
+0000025608 00000 n 
+0000025805 00000 n 
+0000025989 00000 n 
+0000026434 00000 n 
+0000026628 00000 n 
+0000026816 00000 n 
+0000026989 00000 n 
+0000027161 00000 n 
+0000027332 00000 n 
+0000027532 00000 n 
+0000027723 00000 n 
+0000028171 00000 n 
+0000028367 00000 n 
+0000028558 00000 n 
+0000028731 00000 n 
+0000028903 00000 n 
+0000029074 00000 n 
+0000029274 00000 n 
+0000029465 00000 n 
+0000029913 00000 n 
+0000030109 00000 n 
+0000030300 00000 n 
+0000030472 00000 n 
+0000030647 00000 n 
+0000030816 00000 n 
+0000031015 00000 n 
+0000031205 00000 n 
+0000031652 00000 n 
+0000031847 00000 n 
+0000032037 00000 n 
+0000032210 00000 n 
+0000032386 00000 n 
+0000032560 00000 n 
+0000032756 00000 n 
+0000032947 00000 n 
+0000033395 00000 n 
+0000033592 00000 n 
+0000033783 00000 n 
+0000033955 00000 n 
+0000034134 00000 n 
+0000034309 00000 n 
+0000034507 00000 n 
+0000034699 00000 n 
+0000034899 00000 n 
+0000035352 00000 n 
+0000035526 00000 n 
+0000035703 00000 n 
+0000035878 00000 n 
+0000036075 00000 n 
+0000036267 00000 n 
+0000036716 00000 n 
+0000036914 00000 n 
+0000037106 00000 n 
+0000037278 00000 n 
+0000037457 00000 n 
+0000037632 00000 n 
+0000037830 00000 n 
+0000038026 00000 n 
+0000038221 00000 n 
+0000038673 00000 n 
+0000038843 00000 n 
+0000039016 00000 n 
+0000039187 00000 n 
+0000039384 00000 n 
+0000040388 00000 n 
+0000040574 00000 n 
+0000041021 00000 n 
+0000041217 00000 n 
+0000041407 00000 n 
+0000041580 00000 n 
+0000041756 00000 n 
+0000041926 00000 n 
+0000042126 00000 n 
+0000042317 00000 n 
+0000042765 00000 n 
+0000042961 00000 n 
+0000043152 00000 n 
+0000043325 00000 n 
+0000043497 00000 n 
+0000043668 00000 n 
+0000043868 00000 n 
+0000044059 00000 n 
+0000044507 00000 n 
+0000044703 00000 n 
+0000044894 00000 n 
+0000045066 00000 n 
+0000045241 00000 n 
+0000045410 00000 n 
+0000045609 00000 n 
+0000045799 00000 n 
+0000046246 00000 n 
+0000046441 00000 n 
+0000046631 00000 n 
+0000046804 00000 n 
+0000046976 00000 n 
+0000047147 00000 n 
+0000047347 00000 n 
+0000047538 00000 n 
+0000047986 00000 n 
+0000048182 00000 n 
+0000048373 00000 n 
+0000048546 00000 n 
+0000048722 00000 n 
+0000048896 00000 n 
+0000049092 00000 n 
+0000049283 00000 n 
+0000049731 00000 n 
+0000049928 00000 n 
+0000050119 00000 n 
+0000050291 00000 n 
+0000050462 00000 n 
+0000050632 00000 n 
+0000050831 00000 n 
+0000051021 00000 n 
+0000051468 00000 n 
+0000051663 00000 n 
+0000051853 00000 n 
+0000052026 00000 n 
+0000052202 00000 n 
+0000052376 00000 n 
+0000052572 00000 n 
+0000052763 00000 n 
+0000053211 00000 n 
+0000053408 00000 n 
+0000053599 00000 n 
+0000053771 00000 n 
+0000053946 00000 n 
+0000054119 00000 n 
+0000054314 00000 n 
+0000054504 00000 n 
+0000054951 00000 n 
+0000055147 00000 n 
+0000055337 00000 n 
+0000055509 00000 n 
+0000055684 00000 n 
+0000055857 00000 n 
+0000056052 00000 n 
+0000056242 00000 n 
+0000056689 00000 n 
+0000056885 00000 n 
+0000057075 00000 n 
+0000057247 00000 n 
+0000057422 00000 n 
+0000057591 00000 n 
+0000057790 00000 n 
+0000057980 00000 n 
+0000058427 00000 n 
+0000058622 00000 n 
+0000058812 00000 n 
+0000058984 00000 n 
+0000059159 00000 n 
+0000059332 00000 n 
+0000059527 00000 n 
+0000059717 00000 n 
+0000060164 00000 n 
+0000060360 00000 n 
+0000060550 00000 n 
+0000061524 00000 n 
+0000061696 00000 n 
+0000061871 00000 n 
+0000062044 00000 n 
+0000062243 00000 n 
+0000062433 00000 n 
+0000062880 00000 n 
+0000063072 00000 n 
+0000063262 00000 n 
+0000063434 00000 n 
+0000063609 00000 n 
+0000063782 00000 n 
+0000063981 00000 n 
+0000064167 00000 n 
+0000064614 00000 n 
+0000064810 00000 n 
+0000065000 00000 n 
+0000065172 00000 n 
+0000065347 00000 n 
+0000065516 00000 n 
+0000065715 00000 n 
+0000065905 00000 n 
+0000066352 00000 n 
+0000066547 00000 n 
+0000066737 00000 n 
+0000066908 00000 n 
+0000067082 00000 n 
+0000067254 00000 n 
+0000067448 00000 n 
+0000067637 00000 n 
+0000068083 00000 n 
+0000068278 00000 n 
+0000068467 00000 n 
+0000068639 00000 n 
+0000068814 00000 n 
+0000068987 00000 n 
+0000069182 00000 n 
+0000069372 00000 n 
+0000069819 00000 n 
+0000070015 00000 n 
+0000070205 00000 n 
+0000070375 00000 n 
+0000070548 00000 n 
+0000070719 00000 n 
+0000070916 00000 n 
+0000071104 00000 n 
+0000071549 00000 n 
+0000071739 00000 n 
+0000071927 00000 n 
+0000072100 00000 n 
+0000072276 00000 n 
+0000072446 00000 n 
+0000072646 00000 n 
+0000072837 00000 n 
+0000073285 00000 n 
+0000073481 00000 n 
+0000073672 00000 n 
+0000073845 00000 n 
+0000074021 00000 n 
+0000074195 00000 n 
+0000074391 00000 n 
+0000074582 00000 n 
+0000075030 00000 n 
+0000075227 00000 n 
+0000075418 00000 n 
+0000075590 00000 n 
+0000075769 00000 n 
+0000075949 00000 n 
+0000076147 00000 n 
+0000076339 00000 n 
+0000076539 00000 n 
+0000076992 00000 n 
+0000077164 00000 n 
+0000077339 00000 n 
+0000077508 00000 n 
+0000077707 00000 n 
+0000077897 00000 n 
+0000078344 00000 n 
+0000078539 00000 n 
+0000078729 00000 n 
+0000078900 00000 n 
+0000079074 00000 n 
+0000079246 00000 n 
+0000079444 00000 n 
+0000079629 00000 n 
+0000080075 00000 n 
+0000080270 00000 n 
+0000080459 00000 n 
+0000080631 00000 n 
+0000080806 00000 n 
+0000080975 00000 n 
+0000081174 00000 n 
+0000081364 00000 n 
+0000081811 00000 n 
+0000082006 00000 n 
+0000082196 00000 n 
+0000082367 00000 n 
+0000082541 00000 n 
+0000082709 00000 n 
+0000082907 00000 n 
+0000083096 00000 n 
+0000083542 00000 n 
+0000083736 00000 n 
+0000083925 00000 n 
+0000084990 00000 n 
+0000085163 00000 n 
+0000085339 00000 n 
+0000085513 00000 n 
+0000085709 00000 n 
+0000085900 00000 n 
+0000086348 00000 n 
+0000086545 00000 n 
+0000086736 00000 n 
+0000086908 00000 n 
+0000087083 00000 n 
+0000087256 00000 n 
+0000087451 00000 n 
+0000087641 00000 n 
+0000088088 00000 n 
+0000088284 00000 n 
+0000088474 00000 n 
+0000088647 00000 n 
+0000088828 00000 n 
+0000089005 00000 n 
+0000089204 00000 n 
+0000089401 00000 n 
+0000089601 00000 n 
+0000090054 00000 n 
+0000090226 00000 n 
+0000090405 00000 n 
+0000090581 00000 n 
+0000090779 00000 n 
+0000090975 00000 n 
+0000091175 00000 n 
+0000091627 00000 n 
+0000091800 00000 n 
+0000091976 00000 n 
+0000092146 00000 n 
+0000092346 00000 n 
+0000092537 00000 n 
+0000092985 00000 n 
+0000093181 00000 n 
+0000093372 00000 n 
+0000093544 00000 n 
+0000093719 00000 n 
+0000093892 00000 n 
+0000094087 00000 n 
+0000094277 00000 n 
+0000094724 00000 n 
+0000094920 00000 n 
+0000095110 00000 n 
+0000095283 00000 n 
+0000095459 00000 n 
+0000095629 00000 n 
+0000095829 00000 n 
+0000096020 00000 n 
+0000096468 00000 n 
+0000096664 00000 n 
+0000096855 00000 n 
+0000097027 00000 n 
+0000097202 00000 n 
+0000097375 00000 n 
+0000097570 00000 n 
+0000097760 00000 n 
+0000098207 00000 n 
+0000098403 00000 n 
+0000098593 00000 n 
+0000098763 00000 n 
+0000098936 00000 n 
+0000099107 00000 n 
+0000099300 00000 n 
+0000099488 00000 n 
+0000099933 00000 n 
+0000100127 00000 n 
+0000100315 00000 n 
+0000100487 00000 n 
+0000100666 00000 n 
+0000100841 00000 n 
+0000101039 00000 n 
+0000101231 00000 n 
+0000101431 00000 n 
+0000101884 00000 n 
+0000102057 00000 n 
+0000102233 00000 n 
+0000102403 00000 n 
+0000102603 00000 n 
+0000102794 00000 n 
+0000103242 00000 n 
+0000103438 00000 n 
+0000103629 00000 n 
+0000103801 00000 n 
+0000103976 00000 n 
+0000104145 00000 n 
+0000104344 00000 n 
+0000104534 00000 n 
+0000104981 00000 n 
+0000105176 00000 n 
+0000105366 00000 n 
+0000105536 00000 n 
+0000105709 00000 n 
+0000105880 00000 n 
+0000106073 00000 n 
+0000106261 00000 n 
+0000106706 00000 n 
+0000106900 00000 n 
+0000107088 00000 n 
+0000108137 00000 n 
+0000108310 00000 n 
+0000108486 00000 n 
+0000108660 00000 n 
+0000108856 00000 n 
+0000109047 00000 n 
+0000109495 00000 n 
+0000109692 00000 n 
+0000109883 00000 n 
+0000110055 00000 n 
+0000110230 00000 n 
+0000110403 00000 n 
+0000110602 00000 n 
+0000110788 00000 n 
+0000111235 00000 n 
+0000111431 00000 n 
+0000111621 00000 n 
+0000111794 00000 n 
+0000111970 00000 n 
+0000112140 00000 n 
+0000112340 00000 n 
+0000112531 00000 n 
+0000112979 00000 n 
+0000113175 00000 n 
+0000113366 00000 n 
+0000113539 00000 n 
+0000113715 00000 n 
+0000113885 00000 n 
+0000114085 00000 n 
+0000114276 00000 n 
+0000114724 00000 n 
+0000114920 00000 n 
+0000115111 00000 n 
+0000115283 00000 n 
+0000115462 00000 n 
+0000115637 00000 n 
+0000115835 00000 n 
+0000116031 00000 n 
+0000116227 00000 n 
+0000116680 00000 n 
+0000116852 00000 n 
+0000117031 00000 n 
+0000117208 00000 n 
+0000117406 00000 n 
+0000117598 00000 n 
+0000117798 00000 n 
+0000118251 00000 n 
+0000118842 00000 n 
+0000119041 00000 n 
+0000119113 00000 n 
+0000119395 00000 n 
+0000119517 00000 n 
+0000121974 00000 n 
+0000124541 00000 n 
+0000125990 00000 n 
+0000127290 00000 n 
+0000128593 00000 n 
+0000129818 00000 n 
+0000131025 00000 n 
+0000132657 00000 n 
+trailer
+<<
+/ID 
+[<99c4f7b30b1523e471397d43f2749a9e><99c4f7b30b1523e471397d43f2749a9e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 529 0 R
+/Root 528 0 R
+/Size 540
+>>
+startxref
+132827
+%%EOF
